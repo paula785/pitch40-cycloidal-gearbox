@@ -1,0 +1,6 @@
+tight A, combined pitch backlash 0.12 mm, smallest nominal flank gap over 121 profile positions 0.0514 mm
+loose A, combined pitch backlash 0.26 mm, smallest nominal flank gap over 121 profile positions 0.1151 mm
+tight B, combined pitch backlash 0.12 mm, smallest nominal flank gap over 121 profile positions 0.0515 mm
+loose B, combined pitch backlash 0.26 mm, smallest nominal flank gap over 121 profile positions 0.1150 mm
+tight C, combined pitch backlash 0.12 mm, smallest nominal flank gap over 121 profile positions 0.0518 mm
+loose C, combined pitch backlash 0.26 mm, smallest nominal flank gap over 121 profile positions 0.1149 mm

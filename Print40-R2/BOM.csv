@@ -1,0 +1,68 @@
+ID,Qty,Route,Specification,Estimated grams each
+M_motor_mount,1,print,NEMA 23. Ø38.3 pilot x 2. Four captured M5 nuts. Print pilot down.,92.29
+M_motor_nut,4,buy,"M5 full hex nut, 8 across flats",1.12
+A_input_sun,1,print,"8 mm D shaft, flat to +Y. Reverse Z for the bed as in STL.",35.96
+A_ring,1,print,84 inward teeth. Input side on bed. X datum at first inward tooth.,137.91
+A_planet,4,print,24 teeth. Seat one bearing flush each end.,6.29
+A_planet_bearing_1,4,buy,625 bearing 5 x 16 x 5,4.53
+A_inner_shim_1,4,buy,"Shim washer 5.2 x 8 x 0.5, clear shields",0.11
+A_planet_bearing_2,4,buy,625 bearing 5 x 16 x 5,4.53
+A_inner_shim_2,4,buy,"Shim washer 5.2 x 8 x 0.5, clear shields",0.11
+A_axle,4,buy,Ground pin 5 x 25 nominal. Check fit before assembly,3.85
+A_bridge,1,print,Rear bridge with integral posts. Captured nuts face motor. Posts up.,42.81
+A_cage_nut,4,buy,"M4 full hex nut, 7 across flats",0.75
+A_cage_screw,4,buy,M4 x 25 socket head screw,3.67
+A_carrier,1,print,Carrier plus integral next sun. Journal up. Indicated axle sockets on bed.,145.39
+A_support,1,print,Bearing cup open toward arm. Print shoulder down.,89.81
+A_main,1,buy,6811 bearing 55 x 72 x 9,76.29
+A_retainer,1,print,Flat cover captures bearing outer ring,17.11
+B_ring,1,print,72 inward teeth. Input side on bed. X datum at first inward tooth.,155.52
+B_planet,4,print,18 teeth. Seat one bearing flush each end.,5.84
+B_planet_bearing_1,4,buy,625 bearing 5 x 16 x 5,4.53
+B_inner_shim_1,4,buy,"Shim washer 5.2 x 8 x 0.5, clear shields",0.11
+B_planet_bearing_2,4,buy,625 bearing 5 x 16 x 5,4.53
+B_inner_shim_2,4,buy,"Shim washer 5.2 x 8 x 0.5, clear shields",0.11
+B_axle,4,buy,Ground pin 5 x 30 nominal. Check fit before assembly,4.62
+B_bridge,1,print,Rear bridge with integral posts. Captured nuts face motor. Posts up.,39.41
+B_cage_nut,4,buy,"M4 full hex nut, 7 across flats",0.75
+B_cage_screw,4,buy,M4 x 30 socket head screw,4.16
+B_carrier,1,print,Carrier plus integral next sun. Journal up. Indicated axle sockets on bed.,108.41
+B_support,1,print,Bearing cup open toward arm. Print shoulder down.,93.5
+B_main,1,buy,6808 bearing 40 x 52 x 7,30.34
+B_retainer,1,print,Flat cover captures bearing outer ring,21.31
+C_ring,1,print,60 inward teeth. Input side on bed. X datum at first inward tooth.,273.71
+C_planet,5,print,20 teeth. Seat one bearing flush each end.,22.61
+C_planet_bearing_1,5,buy,608 bearing 8 x 22 x 7,11.53
+C_inner_shim_1,5,buy,"Shim washer 8.2 x 12 x 0.5, clear shields",0.24
+C_planet_bearing_2,5,buy,608 bearing 8 x 22 x 7,11.53
+C_inner_shim_2,5,buy,"Shim washer 8.2 x 12 x 0.5, clear shields",0.24
+C_axle,5,buy,Ground pin 8 x 55 nominal. Check fit before assembly,21.68
+C_bridge,1,print,Rear bridge with integral posts. Captured nuts face motor. Posts up.,57.12
+C_cage_nut,5,buy,"M4 full hex nut, 7 across flats",0.75
+C_cage_screw,5,buy,M4 x 55 socket head screw,6.63
+C_carrier,1,print,Through-bolted hollow drive interface. Five nuts trapped on gear side. Journal up.,102.28
+C_support,1,print,Bearing cup open toward arm. Print shoulder down.,280.8
+C_main,1,buy,6807 bearing 35 x 47 x 7,27.04
+C_front_main,1,buy,6807 bearing 35 x 47 x 7,27.04
+C_bearing_inner,1,print,"Inner race spacer, match outer length",1.91
+C_bearing_outer,1,print,"Outer race spacer, match inner length",2.61
+C_nose_spacer,1,print,Drive sleeve shim. Check assembled end play.,2.39
+N_frame_plate,1,print,"47.14 mm square mounting. Flat face, no register. Needs centre opening and flush screws.",111.47
+N_frame_nuts,4,buy,"M5 full hex nut, 8 across flats",1.12
+N_drive_keys,5,buy,Ground pin 5 x 16 nominal. Check fit before assembly,2.46
+N_arm_flange,1,print,Ø84. Four M6 nuts on Ø68. Bolt from arm side. Keep heads flush.,69.21
+N_arm_nut,4,buy,"M6 full hex nut, 10 across flats",2.29
+N_hub_bolt,5,buy,M5 x 55 socket head screw,10.69
+N_hub_nut,5,buy,"M5 full hex nut, 8 across flats",1.12
+T_locator_1,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_2,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_3,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_4,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_5,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_6,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_locator_7,2,buy,Ground pin 4 x 10 nominal. Check fit before assembly,0.99
+T_rod,8,buy,M5 x 220 threaded rod,33.87
+T_washer_1,8,buy,"M5 washer, OD 10, t1",0.42
+T_hex_1,8,buy,"M5 full hex nut, 8 across flats",1.12
+T_washer_2,8,buy,"M5 washer, OD 10, t1",0.42
+T_hex_2,8,buy,"M5 full hex nut, 8 across flats",1.12

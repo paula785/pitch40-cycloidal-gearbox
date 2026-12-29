@@ -1,0 +1,75 @@
+A_bridge                 closed, one solid   [92. 92. 22.] mm
+A_carrier                closed, one solid   [92.  92.  49.4] mm
+A_input_sun              closed, one solid   [43.7 43.7 27.4] mm
+A_planet                 closed, one solid   [29.9 29.9 13.8] mm
+A_retainer               closed, one solid   [120. 120.   2.] mm
+A_ring                   closed, one solid   [120. 120.  32.] mm
+A_support                closed, one solid   [120. 120.  11.] mm
+B_bridge                 closed, one solid   [92. 92. 27.] mm
+B_carrier                closed, one solid   [92.  92.  72.4] mm
+B_planet                 closed, one solid   [27.   26.66 18.8 ] mm
+B_retainer               closed, one solid   [120. 120.   2.] mm
+B_ring                   closed, one solid   [120. 120.  37.] mm
+B_support                closed, one solid   [120. 120.   9.] mm
+C_bearing_inner          closed, one solid   [38. 38. 10.] mm
+C_bearing_outer          closed, one solid   [46.8 46.8 10. ] mm
+C_bridge                 closed, one solid   [92. 92. 52.] mm
+C_carrier                closed, one solid   [92.   92.   49.35] mm
+C_nose_spacer            closed, one solid   [37.7 37.7 14. ] mm
+C_planet                 closed, one solid   [35.2 35.2 43.8] mm
+C_ring                   closed, one solid   [120. 120.  62.] mm
+C_support                closed, one solid   [120. 120.  26.] mm
+M_motor_mount            closed, one solid   [120. 120.   8.] mm
+N_arm_flange             closed, one solid   [84. 84. 12.] mm
+N_frame_plate            closed, one solid   [120. 120.  10.] mm
+01_mount_120             closed, one solid   [120. 120.   2.] mm
+02_arm_84                closed, one solid   [84. 84.  2.] mm
+03_input_D               closed, one solid   [20. 20.  6.] mm
+04_pockets               closed, one solid   [68. 32.  5.] mm
+05_35_journal            closed, one solid   [34.97 34.97  3.  ] mm
+05_40_journal            closed, one solid   [39.97 39.97  3.  ] mm
+05_55_journal            closed, one solid   [54.97 54.97  3.  ] mm
+06_47_seat               closed, one solid   [53. 53.  3.] mm
+06_52_seat               closed, one solid   [58. 58.  3.] mm
+06_72_seat               closed, one solid   [78. 78.  3.] mm
+A_planet_3mm             closed, one solid   [29.9 29.9  3. ] mm
+A_ring_3mm               closed, one solid   [120. 120.   3.] mm
+A_sun_3mm                closed, one solid   [43.7 43.7  3. ] mm
+B_planet_3mm             closed, one solid   [27.   26.66  3.  ] mm
+B_ring_3mm               closed, one solid   [120. 120.   3.] mm
+B_sun_3mm                closed, one solid   [51.3 51.3  3. ] mm
+C_planet_3mm             closed, one solid   [35.2 35.2  3. ] mm
+C_ring_3mm               closed, one solid   [120. 120.   3.] mm
+C_sun_3mm                closed, one solid   [35.2 35.2  3. ] mm
+Print40-R2.step: 210 STEP solids valid after re-import
+A_bridge.step: 1 STEP solids valid after re-import
+A_carrier.step: 1 STEP solids valid after re-import
+A_input_sun.step: 1 STEP solids valid after re-import
+A_planet.step: 1 STEP solids valid after re-import
+A_retainer.step: 1 STEP solids valid after re-import
+A_ring.step: 1 STEP solids valid after re-import
+A_support.step: 1 STEP solids valid after re-import
+B_bridge.step: 1 STEP solids valid after re-import
+B_carrier.step: 1 STEP solids valid after re-import
+B_planet.step: 1 STEP solids valid after re-import
+B_retainer.step: 1 STEP solids valid after re-import
+B_ring.step: 1 STEP solids valid after re-import
+B_support.step: 1 STEP solids valid after re-import
+C_bearing_inner.step: 1 STEP solids valid after re-import
+C_bearing_outer.step: 1 STEP solids valid after re-import
+C_bridge.step: 1 STEP solids valid after re-import
+C_carrier.step: 1 STEP solids valid after re-import
+C_nose_spacer.step: 1 STEP solids valid after re-import
+C_planet.step: 1 STEP solids valid after re-import
+C_ring.step: 1 STEP solids valid after re-import
+C_support.step: 1 STEP solids valid after re-import
+M_motor_mount.step: 1 STEP solids valid after re-import
+N_arm_flange.step: 1 STEP solids valid after re-import
+N_frame_plate.step: 1 STEP solids valid after re-import
+STL profiles. A sun restored from inverted print orientation. Check all planet clockings, then one complete repeating tooth engagement at 241 positions for each stage.
+A min flank distance in mm: sun 0.0817, ring 0.0787. Envelope gaps to post 9.710, to adjacent planet 18.890.
+B min flank distance in mm: sun 0.0816, ring 0.0787. Envelope gaps to post 11.585, to adjacent planet 24.548.
+C min flank distance in mm: sun 0.0816, ring 0.0787. Envelope gaps to post 1.678, to adjacent planet 2.418.
+print: 34 pieces, 2042.5 estimated g
+buy: 176 pieces, 968.1 estimated g
+Mass assumes fully solid PA6-CF 1.15 g/cm3, simplified fasteners and effective bearing density 5.0 g/cm3. No motor, external bracket, mounting screws, brake or arm included.

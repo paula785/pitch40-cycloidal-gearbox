@@ -1,0 +1,13 @@
+Python 3.10 on Windows, isolated environment with requirements.txt. Run from the extracted folder. Use a working copy. Existing generated files are overwritten.
+
+python source/build.py --mesh
+python source/build.py --step
+python source/fit.py
+python source/alternate.py
+python source/load.py
+python source/check.py
+python source/viewer.py
+
+The mesh export writes temporary preview geometry to meshR2 beside the working folder. The first command builds the nominal STL set, placements, static overlap checks and BOM. The STEP backend uses the same construction with straight spline segments following the sampled involute curves. Re-import time can be several minutes. Parts are in assembled orientation in STEP. The A input gear alone is inverted for printing in its STL. The viewer runs offline with WebGL 2 and gzip decompression support.
+
+Review the printed tolerance coupons and select your slicer calibration per hole / outside contour. All dimensions are in mm. This release fixes the axial stack, pin lengths, screw lengths and stage positions in code. Changing a single parameter does not retune the complete assembly. Repeat the geometry checks and update the written guide, quick lists and application calculations after any change.

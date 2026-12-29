@@ -1,0 +1,275 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Print40 R2 | Fabrication guide</title><style>
+*{box-sizing:border-box}body{margin:auto;background:#e4eef1;color:#173749;font:16px/1.57 system-ui}main{max-width:1050px;margin:auto;padding:4% 5%;background:white}h1{font-size:44px;color:#096462;margin:0;line-height:1.1}h2,h3{color:#0c465a;line-height:1.2;margin-top:38px;padding-top:16px;border-top:1px solid #b6ced6;break-after:avoid}h1+h2{border:0;font-weight:500;margin-top:0}a{color:#006565;font-weight:600}img{width:100%;display:block;border-radius:8px}img[src="stage-C.png"]{max-width:760px;margin:auto}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}td,th{padding:9px 11px;text-align:left;vertical-align:top}tr:nth-child(even){background:#f1f6f8}th{background:#133e53;color:white}li{margin-bottom:10px}h2+p,p:first-of-type{background:#fff4d9;padding:14px;border-left:4px solid #da831d}tr,img{break-inside:avoid}@media print{main{padding:0}body{font-size:10.5pt}th{color:black}} </style><main><h1 id="print40-r2">Print40 R2</h1>
+<h2 id="401-planetary-gearbox-for-a-nema-23-motor">40:1 planetary gearbox for a NEMA 23 motor</h2>
+<p><strong>Start with the small fit set.</strong> This is an untested prototype for a 5 kg, 550 mm, roughly uniform arm without a payload. All custom parts are for FDM printing. No custom turning, milling, shaft broaching or CNC gear cutting is specified. Use stock bearings, smooth steel pins, shims and fasteners. Do not use printed hardware substitutes.</p>
+<p><a href="Print40.html">Run the offline 3D viewer</a> · <a href="assembly/Print40-R2.step">STEP assembly</a> · <a href="print_list.csv">Print list</a> · <a href="shopping.csv">Hardware</a> · <a href="ASSEMBLY.md">Assembly</a> · <a href="ENGINEERING.md">Calculations</a></p>
+<p><img alt="Section through the three printed planetary stages" src="preview.png" /></p>
+<p><strong>Do not hang the arm on the first print.</strong> The load calculations are estimates. A real joint needs a rigid support, independent fall protection, a suitable power-off brake and guarded qualifying tests. The gearbox can back-drive.</p>
+<h3 id="how-it-fits">How it fits</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Revision 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Envelope</td>
+<td>Ø120 mm housing, 215 mm motor face to arm face, 229 mm including the rear stud overhang. Add motor, bracket, guards and brake</td>
+</tr>
+<tr>
+<td>Calculated mass</td>
+<td>About 3.01 kg with solid prints, including about 2.04 kg of polymer. Motor and external hardware excluded</td>
+</tr>
+<tr>
+<td>Print bed</td>
+<td>Largest footprint 120 × 120 mm. Tallest part 72.4 mm. Leave brim clearance</td>
+</tr>
+<tr>
+<td>Input</td>
+<td>47.14 mm square M5 pattern, Ø38.3 × 2 mm recess, nominal Ø8 D shaft with 0.5 mm flat. Assumes 21 mm projection with at least the outer 16 mm flat</td>
+</tr>
+<tr>
+<td>Fixed front mounting</td>
+<td>Four M5 on 47.14 mm square. Flat face without a pilot. Allow clearance for a rotating Ø37.7 sleeve and external studs on Ø110</td>
+</tr>
+<tr>
+<td>Arm attachment</td>
+<td>Ø84 rotating flange with four captured M6 nuts on a Ø68 circle. Four holes on a 48.08 mm square. The arm needs a matching face</td>
+</tr>
+<tr>
+<td>Output speed</td>
+<td>3–5 rpm from 120–200 rpm motor input, same direction</td>
+</tr>
+<tr>
+<td>Construction</td>
+<td>24 unique production STLs, 34 printed pieces in total, 30 ball bearings, 176 bought pieces including washers and nuts</td>
+</tr>
+</tbody>
+</table>
+<p>The original motor's bolt pattern is retained. The rotating flange replaces the former Ø8 output shaft. If your arm has an 8 mm clamp, this is <strong>not a direct replacement</strong>. Check both gauges before printing the housing. There is only 4 mm between the stationary front plate and the back of the rotating flange. A bracket in that gap needs flush fasteners, an adequate centre opening and positive clearance throughout rotation. Aim for at least 1 mm axial running clearance after accounting for runout. If the bracket cannot fit, support the case with a separate cradle at both ends. Do not cantilever the entire reducer from a thin motor bracket.</p>
+<p><img alt="Enclosed reducer" src="assembled.png" /></p>
+<h3 id="first-prints">First prints</h3>
+<ol>
+<li>Print <a href="fit/01_mount_120.stl">01_mount_120</a> and <a href="fit/02_arm_84.stl">02_arm_84</a> flat at 100%. Check both faces on your robot. The first gauge represents the stationary front opening. The rear motor pilot recess is a different diameter.</li>
+<li>Try <a href="fit/03_input_D.stl">03_input_D</a> on the actual motor. It should slide without cracking or obvious rocking. Check the flat length before printing the sun. The gauge tests the D section only.</li>
+<li>Print <a href="fit/04_pockets.stl">04_pockets</a> with the clipped corner at top left. From left to right it checks Ø22.03 and Ø16.03 bearing pockets, then Ø8.08, Ø5.08 and Ø4.14 pin holes. Also try the three journal and seat rings with real 6811, 6808 and 6807 bearings. Condition nylon before final checks.</li>
+<li>Test a 3 mm sun, planets and ring for each stage. Use the actual planet counts below. Arrange on the matching 1:1 clocking sheet viewed from the arm side. The sheet shows tooth phase. These slices cannot carry the arm.</li>
+<li>Change slicer hole compensation or contour compensation in small measured increments and repeat the relevant gauge. Keep all tooth pitch diameters, pin centres and bolt circles unchanged. Avoid scaling the complete model. If a small gap cannot be reproduced, pause before spending material on the full set.</li>
+</ol>
+<h3 id="gears-and-printing">Gears and printing</h3>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Sun / planet / ring teeth</th>
+<th style="text-align: right;">Planet copies</th>
+<th style="text-align: right;">Module</th>
+<th style="text-align: right;">Width of planet</th>
+<th style="text-align: right;">Reduction</th>
+<th>Clocking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>36 / 24 / 84</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1.15</td>
+<td style="text-align: right;">13.8 mm</td>
+<td style="text-align: right;">10/3</td>
+<td><a href="inspection/A_clocking.svg">A</a></td>
+</tr>
+<tr>
+<td>B</td>
+<td>36 / 18 / 72</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1.35</td>
+<td style="text-align: right;">18.8 mm</td>
+<td style="text-align: right;">3</td>
+<td><a href="inspection/B_clocking.svg">B</a></td>
+</tr>
+<tr>
+<td>C</td>
+<td>20 / 20 / 60</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">43.8 mm</td>
+<td style="text-align: right;">4</td>
+<td><a href="inspection/C_clocking.svg">C</a></td>
+</tr>
+</tbody>
+</table>
+<p>Print one of each STL in <strong>print</strong> except the planets, which require 4, 4 and 5 copies. A carrier includes B's sun and B carrier includes C's sun. The printed ring teeth double as the structural housing. Each planet rides on two ball bearings and a steel pin supported by two carrier plates.</p>
+<ul>
+<li>Start with the <strong>default planets</strong>. Try the loose slices in <strong>options/loose</strong> only after checking pitch, bearing alignment and elephant foot. The tight slices in <strong>options/tight</strong> are for a calibrated printer. Use one fit throughout a given stage. Replace only the planets. Files ending in slice are test pieces. No hand reshaping of the teeth is intended.</li>
+<li>The estimate assumes dry, conditioned PA6-CF and solid parts. Use your filament maker's nozzle size, enclosure and drying guidance. A hardened 0.4 mm nozzle if the filament supports it, 0.16–0.20 mm layers, at least six perimeters and solid load paths are trial settings. Check slicer preview for disappearing tooth tips. Do not assume a 0.6 mm nozzle reproduces the smallest tips.</li>
+<li>Keep the supplied STL orientation. The input sun is already flipped for printing. Journals and cage posts point up. Use elephant-foot compensation, tune bridging at sockets and nut traps and keep supports off gear flanks. Verify no delamination, undersized sockets or warped faces. Print test parts in cheaper plastic only for fit checks.</li>
+<li>The CAD journal diameters are 0.03 mm below nominal and bearing seat diameters 0.03 mm above. These are calibration starting points. Rings must seat square without spinning or squeezing the races. Use test prints to select a snug result and check after humidity and temperature conditioning. If that cannot be achieved by printing, do not proceed to load testing.</li>
+</ul>
+<h2 id="assembly-sequence">Assembly sequence</h2>
+<p>Use <a href="BOM.csv">BOM.csv</a> for the exact part IDs. In the viewer select Assembled and set Explode to zero to see true positions. In the cutaway, the front side of selected parts is hidden. The motor sits at the left. Positive Z runs toward the arm. Display colors indicate function, not material. Fasteners are simple solid envelopes.</p>
+<h3 id="1-lay-out-the-stationary-stack">1 • Lay out the stationary stack</h3>
+<table>
+<thead>
+<tr>
+<th>Layer from motor toward arm</th>
+<th>Z range, mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M_motor_mount</td>
+<td>−8 to 0</td>
+</tr>
+<tr>
+<td>A_ring / A_support / A_retainer</td>
+<td>0–32 / 32–43 / 43–45</td>
+</tr>
+<tr>
+<td>B_ring / B_support / B_retainer</td>
+<td>45–82 / 82–91 / 91–93</td>
+</tr>
+<tr>
+<td>C_ring / C_support / N_frame_plate</td>
+<td>93–155 / 155–181 / 181–191</td>
+</tr>
+<tr>
+<td>N_arm_flange</td>
+<td>195–207</td>
+</tr>
+</tbody>
+</table>
+<p>Use eight M5 × 220 studs on Ø110. Leave about 14 mm projecting behind the motor mounting face and 7 mm in front of the stationary face. If pre-cut studs are unavailable, ordinary M5 threaded rod can be hand-cut and deburred with nuts pre-threaded. Each end uses one washer and one nut. Keep threads out of bearing bores.</p>
+<p>Each of the seven interfaces at Z = 0, 32, 45, 82, 93, 155 and 181 has two 4 × 10 steel locators. Start on the X axis and alternate X and Y. At 45 and 93 the dowels pass through the thin retainer and into the support. Dry-stack the stationary parts first. Verify that all faces close without pin bottoming and rings remain round with light tie pressure.</p>
+<h3 id="2-build-the-three-planet-cages">2 • Build the three planet cages</h3>
+<p><img alt="Final stage with five planets" src="stage-C.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Cage</th>
+<th>Roller bearings</th>
+<th>Ground pins</th>
+<th>Carrier screws</th>
+<th>Inner-race shims</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>8 × 625</td>
+<td>4 × Ø5 × 25</td>
+<td>4 × M4 × 25</td>
+<td>8 × 0.5 mm</td>
+</tr>
+<tr>
+<td>B</td>
+<td>8 × 625</td>
+<td>4 × Ø5 × 30</td>
+<td>4 × M4 × 30</td>
+<td>8 × 0.5 mm</td>
+</tr>
+<tr>
+<td>C</td>
+<td>10 × 608</td>
+<td>5 × Ø8 × 55</td>
+<td>5 × M4 × 55</td>
+<td>10 × 0.5 mm</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Match two bearings to each planet. Seat one flush in each face, pressing only on the outer ring. Verify both rotate freely. Use straight, smooth pins selected for sliding assembly through the actual inner races. An oversized press dowel can damage the bearings. Check diameter before ordering multiples.</li>
+<li>Insert M4 nuts into the motor-facing bridge pockets. Set the pins into the blind bridge sockets. Place one thin shim on each pin, then a planet and one more shim. Shims should touch only the inner rings. The nominal stack allows 0.2 mm total float. Measure before changing shim thickness.</li>
+<li>For C only, install the five M5 drive nuts into the rear face of C_carrier now. Hold them in their pockets during assembly. Check that each stays below the face. Fit the carrier over the pin tips and align the posts. Secure it from the arm side with the specified M4 screws. Confirm both ends of each pin are supported and no screw projects past the bridge.</li>
+<li>Check all planets turn independently. The A and B carriers have integral sun gears extending forward. Check them for wobble. Do not apply bolt torque values intended for metal joints to nylon. Establish preload on representative printed coupons and inspect for creep.</li>
+</ol>
+<h3 id="3-assemble-from-the-motor-end">3 • Assemble from the motor end</h3>
+<ul>
+<li>Capture four M5 nuts inside M_motor_mount. Fit the motor using screws selected for the real motor flange. End the screws flush with the inner face to clear the moving cage. With power isolated, install the D sun with its smooth boss facing the motor. Verify shaft engagement, absence of rubbing, and that the motor register seats. The input sun is trapped between the motor and first carrier after assembly.</li>
+<li>Add A_ring and slide in cage A with the bridge first. Rotate each planet gently to line up both gear meshes. Use the printed <a href="inspection/A_clocking.svg">A</a>, <a href="inspection/B_clocking.svg">B</a> and <a href="inspection/C_clocking.svg">C</a> sheets at a verified 100 mm scale. At the illustrated home position there is a sun tooth and a ring tooth on +X. Stage B alternates planet phase by half a tooth between adjacent planets. Do not force a planet into place. The next integral sun can rotate during insertion.</li>
+<li>Install A_support and a 6811 bearing over the A carrier journal. The 55 mm bore clears the B sun. A_retainer captures the outer ring. Apply force only to the ring that is being fitted and support the opposite side of the assembly. Repeat the sequence using B_ring, cage B, B_support, 6808 and B_retainer. Confirm free hand motion after each layer.</li>
+<li>Insert C_ring and cage C. Install C_support and the first 6807. Slide C_bearing_inner and C_bearing_outer into the corresponding races, then the second 6807. The two spacers should match in height and must not rub the bearing shields. Check the 17 mm bearing centre spacing and free turning. This bearing pair supports the carrier. Verify the external arm moment separately or use an independent arm pivot.</li>
+<li>Capture the four M5 nuts behind N_frame_plate. Fit this cover, then slide C_nose_spacer over the journal. Finish the tie rods in a cross pattern in small increments. Check roundness and drag after tightening. Use suitable anti-loosening measures compatible with the plastic.</li>
+<li>Fit the stationary robot bracket <strong>before</strong> adding the rotating flange. Check all mounting screws are flush and clear the rotating envelope. Insert five Ø5 × 16 drive dowels into the journal face. Seat four M6 nuts in the back of N_arm_flange. Align the five dowel holes and tighten the five M5 × 55 hub bolts evenly into the trapped C nuts. The smooth dowels carry torque. The bolts clamp the stack. Check engagement, dowel depth and bearing freedom as the gap closes. Adjust by reprinting the nose spacer if needed. Do not pull an inaccurate stack together by force.</li>
+<li>Measure actual end float and runout. The arm fasteners must not project through the back of the flange. Leave the real arm disconnected until the independent safety and load tests pass.</li>
+</ul>
+<h2 id="engineering-limits-and-test-plan">Engineering limits and test plan</h2>
+<p><strong>Prototype only.</strong> All numbers below are calculations or digital geometry checks. No printed unit has been load tested. No continuous, shock or lifetime rating is claimed. The heavier R1 used eccentric shafts, external sleeves and large metal plates. R2 uses three fixed-ring planetary stages to avoid machining those parts.</p>
+<h3 id="torque-and-motor">Torque and motor</h3>
+<p>For a 5 kg arm with its balance point 275 mm from the pivot, horizontal gravity torque is 13.49 N·m. Measure the real arm. Each additional 10 mm of offset adds 0.49 N·m. Each 100 g added at the tip adds 0.54 N·m. The original 14.5 N·m running assumption leaves about 1.01 N·m for acceleration, cables and other external resistance. Ideal arm inertia alone is 0.504 kg·m², so 2 rad/s² uses that entire difference.</p>
+<p>The 22 N·m design case provides a 1.52 ratio to the estimated running load. The reduction is (1 + 84/36) × (1 + 72/36) × (1 + 60/20) = 40. At assumed 85% efficiency per stage, combined efficiency is 61.4%. The motor would need about 0.59 N·m for 14.5 N·m output or 0.90 N·m for 22 N·m output before acceleration and additional losses. These are required operating torques. Verify the actual 24 V driver and motor at 120–200 rpm and at startup. Do not use a holding torque specification or an untested current setting as proof.</p>
+<h3 id="what-changes-the-result">What changes the result</h3>
+<p>The <a href="inspection/loads.csv">screening table</a> uses an assumed 4.5 GPa modulus and 0.38 Poisson ratio for both nylon parts. The input force is applied at the sun pitch radius. The local calculation uses 25° pressure angle, pitch-point involute curvature, elastic line contact, simple pin bending with a centre load and either full width or 70% effective width. Each planet is assumed to transmit one active tooth pair per interface. The number of loaded planets is a sensitivity case. Printed pitch errors and deflections determine actual sharing.</p>
+<table>
+<thead>
+<tr>
+<th>C stage at 22 N·m</th>
+<th style="text-align: right;">Pitch pressure, full face</th>
+<th style="text-align: right;">At 70% face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Five loaded planets</td>
+<td style="text-align: right;">22.46 MPa</td>
+<td style="text-align: right;">26.85 MPa</td>
+</tr>
+<tr>
+<td>Two loaded planets</td>
+<td style="text-align: right;">35.51 MPa</td>
+<td style="text-align: right;">42.45 MPa</td>
+</tr>
+<tr>
+<td>One loaded planet</td>
+<td style="text-align: right;">50.22 MPa</td>
+<td style="text-align: right;">60.03 MPa</td>
+</tr>
+</tbody>
+</table>
+<p>At 14.5 N·m a single loaded planet at 70% face gives 48.73 MPa. Even the two-planet 22 N·m case is close to the original project's assumed 45 MPa benchmark. That benchmark is not a verified allowable for this print or a gear-life limit. Stage B can also exceed it under a one-planet edge load. If ink transfer or wear is confined to one planet or an edge, stop and correct pitch, bearing fits and alignment before increasing load. A marking test alone cannot quantify load sharing.</p>
+<p>The calculation excludes tooth root fatigue, tip and end contact, actual anisotropy, layer failure, bearing life, motor shaft flat wear, carrier bending, shaft-to-flange slip, housing creep, combined moment, impacts and thermal drift. The output joint needs its own structural check. At 22 N·m five equally loaded drive pins on 12.4 mm radius would carry about 355 N each. Two loaded pins would each see about 887 N. Inspect the printed sockets for ovalization and cracks.</p>
+<h3 id="motion-and-tolerance">Motion and tolerance</h3>
+<p>The <a href="inspection/checks.txt">geometry report</a> tests STL sections over a repeating tooth engagement at 241 samples for each stage plus all home-position planet clockings. <a href="inspection/static.txt">Static checks</a> cover nominal solid volumes at one position. Bearing internals, thread detail, motor body, mount, external load and printing deviations are outside those checks.</p>
+<table>
+<thead>
+<tr>
+<th>Planet set</th>
+<th style="text-align: right;">Transverse backlash per mesh</th>
+<th style="text-align: right;">Minimum nominal flank gap</th>
+<th style="text-align: right;">Approximate reversal at 550 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tight</td>
+<td style="text-align: right;">0.12 mm</td>
+<td style="text-align: right;">0.051 mm</td>
+<td style="text-align: right;">2.7 mm</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td style="text-align: right;">0.18 mm</td>
+<td style="text-align: right;">0.079 mm</td>
+<td style="text-align: right;">4.0 mm</td>
+</tr>
+<tr>
+<td>Loose</td>
+<td style="text-align: right;">0.26 mm</td>
+<td style="text-align: right;">0.115 mm</td>
+<td style="text-align: right;">5.8 mm</td>
+</tr>
+</tbody>
+</table>
+<p>The reversal estimate sums the backlash divided by each carrier radius and the remaining downstream reduction. It excludes the motor D bore, journal and pin play, shaft twist, mounting error and tooth compliance. It is not measured repeatability. The <a href="inspection/alternates.txt">alternative check</a> covers the replacement tooth profiles only. Printed geometry under humidity and load may close the nominal gaps. Do not fit tight planets to compensate for a loose output joint.</p>
+<h3 id="qualification-before-lifting">Qualification before lifting</h3>
+<ol>
+<li>Verify hardware dimensions, wheel retention and runout, fastener retention, external support and printed material properties. A qualified mechanical review should cover tooth bending and the actual bracket loading before powered load tests. The 120 mm end pattern does not prove an existing bracket is strong enough.</li>
+<li>With motor isolated, hand-turn through at least 40 input turns each way. Confirm one output revolution in the same direction, continuous motion, no contact with covers and no pin movement. Measure lash by locking the input and reversing a small known output torque.</li>
+<li>Use a guarded restrained bench rig with torque limiting, emergency stop and no suspended arm. Check no-load current and temperature first. Increase only through approved load steps. Use a torque sensor or calibrated brake. Inspect marking compound transfer, sockets, temperature and backlash between steps. Stop on rising drag, missed steps, debris, cracks, softening or loose parts.</li>
+<li>Test 14.5 N·m at the required speed, duty and service environment, including starts, reversals and dwell. Reserve 22 N·m for separate controlled qualification only after lower tests pass. Repeat after moisture conditioning and representative endurance cycles. Record results in <a href="inspection/bench_log.csv">bench log</a>.</li>
+<li>Before gravity service, independently size and test a normally engaged brake, secondary catch and physical support with a captive test load. A motor brake alone cannot catch a failed gear. Never rely on self-locking, driver current or energized holding torque. Keep people clear of the fall and pinch zones.</li>
+</ol>
+<h3 id="references">References</h3>
+<p>The <a href="https://github.com/moaaz9222/nema23-40to1-cycloidal-gearbox/tree/845ef78056dc53be397b519a3fc064bd2871bc06">reference gearbox</a> supplies arm and motor assumptions. See <a href="https://d2t1xqejof9utc.cloudfront.net/files/227482/gear_guide1.pdf#page=122">KHK gear geometry</a>, <a href="https://www.skf.com/uk/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-61811-2RS1">SKF 61811 bearing</a>, <a href="https://www.skf.com/uk/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-W%2061807-2RS1">SKF 61807 bearing</a>, <a href="https://www.orientalmotor.com/stepper-motors/technology/speed-torque-curves-for-stepping-motors.html">stepper speed and torque</a> and <a href="https://www.mayr.com/en/lp/robotics-and-automation">robot brake applications</a>. None of these sources validates this prototype.</p></main></html>

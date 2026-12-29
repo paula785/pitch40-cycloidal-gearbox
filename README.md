@@ -1,3 +1,21 @@
+# Print40 R2 · 3D-printable NEMA 23 gearbox
+
+**[Download the fit kit](downloads/Print40-R2-fit-kit.zip)** · **[Download the complete R2 design](downloads/Print40-R2.zip)** · [Browse the R2 files](Print40-R2/)
+
+This 40:1 planetary prototype uses printed custom parts and standard bearings, pins, shims and fasteners. The housing is 120 mm in diameter and measures 215 mm between mounting faces. Estimated mass is 3.01 kg before the motor, brake and external bracket.
+
+![Cutaway of the Print40 R2 planetary gearbox](Print40-R2/preview.png)
+
+**Print the mounting gauges first.** The output is an 84 mm flange with four M6 bolts on a 68 mm pitch circle. The design has no verified load rating. Keep the arm independently supported until the assembly has passed guarded testing and has a suitable power-off brake.
+
+Extract the complete R2 package and open **START_HERE.html** locally for the build guide or **Print40.html** for the interactive viewer.
+
+[STL parts](Print40-R2/print/) · [Assembly STEP](Print40-R2/assembly/Print40-R2.step) · [Hardware list](Print40-R2/shopping.csv) · [Assembly instructions](Print40-R2/ASSEMBLY.md) · [Engineering checks](Print40-R2/ENGINEERING.md)
+
+---
+
+The original cycloidal R1 design remains below. Its files are at the repository root. Keep the two builds separate.
+
 # Pitch40 • R1
 ## Bench prototype for a fixed robotic arm base
 

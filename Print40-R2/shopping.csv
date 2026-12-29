@@ -1,0 +1,26 @@
+Item,Quantity,Specification,Use
+625,16,5 x 16 x 5,Two per A and B planet
+608,10,8 x 22 x 7,Two per C planet
+6811 or 61811,1,55 x 72 x 9,A carrier
+6808 or 61808,1,40 x 52 x 7,B carrier
+6807 or 61807,2,35 x 47 x 7,C output
+Smooth axle,4,5 x 25,A planets
+Smooth axle,4,5 x 30,B planets
+Smooth axle,5,8 x 55,C planets
+Steel dowel,14,4 x 10,Stationary plate alignment
+Steel dowel,5,5 x 16,Flange torque keys
+Shim,16,5 nominal bore x 8 OD x 0.5,A and B planet bearing inner rings
+Shim,10,8 nominal bore x 12 OD x 0.5,C planet bearing inner rings
+M4 socket head,4,M4 x 25,A cage
+M4 socket head,4,M4 x 30,B cage
+M4 socket head,5,M4 x 55,C cage
+M4 nuts,13,7 AF x 3.2,Carrier posts
+M5 socket head,5,M5 x 55,Flange to C carrier
+M5 threaded rods,8,M5 x 220,Case clamping
+M5 nuts,29,8 AF x 4,16 on ties + 4 motor + 4 frame + 5 hub
+M5 washers,16,OD 10 x 1,Case clamping
+M6 full nuts,4,10 AF x 5,Arm flange
+External motor screws,4,M5 length by motor flange,Check actual motor through holes
+External front frame screws,4,M5 flush length by fixture,Check moving flange clearance
+External arm screws,4,M6 length by arm fixture,No rear projection
+External systems,As required,NEMA 23 motor driver brake catch frame guards compatible gear grease and limiting hardware,Excluded from CAD mass
