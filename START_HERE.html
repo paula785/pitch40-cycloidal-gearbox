@@ -1,0 +1,180 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Pitch40 R1 · Bench guide</title><style>
+*{box-sizing:border-box}body{background:#eaf1f3;color:#1c3647;font:16px/1.55 system-ui;margin:0 auto}main{max-width:980px;margin:auto;background:white;padding:4% 6%}h1{font-size:42px;line-height:1.15;color:#085657;letter-spacing:-1px;margin:8px 0}h2{font-size:24px;line-height:1.35;border-top:1px solid #ccdbe3;margin-top:32px;padding-top:18px;color:#0c455a;break-after:avoid}h1+h2{margin-top:0;border:0;font-weight:500}p:first-of-type{background:#fff1d9;padding:15px;border-left:4px solid #cf8123}img{width:100%;display:block}table{border-collapse:collapse;width:100%;font-size:.94em}td,th{text-align:left;padding:10px}th{color:white;background:#114c5e}tr:nth-child(even){background:#eef6f6}li{margin-bottom:.7em}a{color:#007375;font-weight:600}tr,img{break-inside:avoid}@media print{main{padding:0}body{font-size:11pt;background:white}th{color:black}}
+</style><main><h1>Pitch40 • R1</h1>
+<h2>Bench prototype for a fixed robotic arm base</h2>
+<p><strong>Start with the fit samples.</strong> This reducer weighs about 15.05 kg before the motor, brake, frame and auxiliary fasteners. Its intended mounting is stationary. The moving arm is a separate 5 kg. A moving elbow, tip payload or heavy wrist requires a new analysis. No physical load rating has been established.</p>
+<p><a href="Pitch40.html">Offline 3D viewer</a> · <a href="assembly/Pitch40.step">STEP assembly</a> · <a href="parts.csv">Parts</a> · <a href="hardware.csv">Other hardware</a> · <a href="inspection/bench_log.csv">Test log</a></p>
+<p><img alt="The two stages and their printed discs" src="preview.png" /></p>
+<p>Set Explode to zero to see assembly positions. The cutaway omits selected parts. Colors identify functions. The model uses millimetres and simplified bearing envelopes.</p>
+<h2>01 • Geometry and build requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>A • motor side</th>
+<th>B • arm side</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reduction</td>
+<td>5 lobes, 6 ring sleeves, −5:1</td>
+<td>8 lobes, 9 ring sleeves, −8:1</td>
+</tr>
+<tr>
+<td>At 4 rpm output</td>
+<td>160 → 32 rpm</td>
+<td>32 → 4 rpm</td>
+</tr>
+<tr>
+<td>Two different printed discs</td>
+<td>14 mm each</td>
+<td>60 mm each</td>
+</tr>
+<tr>
+<td>Crank</td>
+<td>6 mm eccentricity, Ø35 journals</td>
+<td>Same, opposed by 180°</td>
+</tr>
+<tr>
+<td>Ring</td>
+<td>Ø162 pitch circle, Ø22 rollers</td>
+<td>Same diameters</td>
+</tr>
+<tr>
+<td>Carrier</td>
+<td>Six Ø14 × 8 hollow pins on Ø86 PCD</td>
+<td>Same pattern, longer pins</td>
+</tr>
+<tr>
+<td>Output sleeves</td>
+<td>Ø18 outside, Ø14.04 bore</td>
+<td>Same diameters</td>
+</tr>
+<tr>
+<td>Finished disc bores</td>
+<td>Ø47 seat, six Ø30.12 holes</td>
+<td>Same diameters</td>
+</tr>
+<tr>
+<td>Housing span</td>
+<td>56 mm</td>
+<td>148 mm</td>
+</tr>
+</tbody>
+</table>
+<p>Both stages reverse so the arm turns in the motor direction. The first metal carrier drives the second steel crank through a Ø20 double-D socket with 15 mm across flats. Metal bridges support both ends of the output pins. Hard-coated aluminium sleeves run on ground steel with a compatible lubricant. Check wear, breakaway torque and temperature. These plain sleeves introduce sliding losses.</p>
+<p><strong>Space.</strong> Ø214 mm plates, 302 mm from motor face to arm face, 313 mm including rear tie overhang. Add motor, brake, frame and tool clearance. The largest upright print spans roughly 199 × 199 × 148 mm. A 220 mm bed is a reasonable starting point if the usable area permits a brim. Keep the supplied orientation. Precision tubes between metal plates carry compression. The printed shrouds do not carry the clamp preload.</p>
+<p><strong>Fabrication.</strong> Four torque-carrying PA6-CF discs and two shrouds are printable. The metal folder holds nominal part models for shop review. Budget for machining, grinding and coating. If only a printer is available, stop after the fit study. Making the structural metal parts in plastic invalidates the calculations.</p>
+<h2>02 • Arm and drive checks</h2>
+<p>Static horizontal torque is 5 × 9.81 × 0.275 = <strong>13.49 N·m</strong> for the roughly uniform 550 mm arm with no payload. Measure the actual balance point. Each additional 10 mm adds 0.49 N·m. The original 14.5 N·m running assumption leaves 1.01 N·m above gravity. The ideal arm inertia is 0.504 kg·m². An acceleration of 2 rad/s² alone would use that difference before cables and drive losses.</p>
+<p><strong>22 N·m is a calculation case.</strong> The original 3–5 rpm output needs 120–200 rpm input. Assuming 60%, 70% or 80% total efficiency, 22 N·m requires 0.917, 0.786 or 0.688 N·m at the motor. Verify torque at speed with the actual motor, driver and bus. Holding torque does not establish running torque. Verify RMS and peak current conventions. Include independent torque limiting and stop on position error.</p>
+<table>
+<thead>
+<tr>
+<th>Calculated peak ring contact pressure</th>
+<th style="text-align: right;">14.5 N·m</th>
+<th style="text-align: right;">22 N·m</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A • one disc, biased gaps</td>
+<td style="text-align: right;">33.0 MPa</td>
+<td style="text-align: right;">40.7 MPa</td>
+</tr>
+<tr>
+<td>B • equal sharing</td>
+<td style="text-align: right;">21.5 MPa</td>
+<td style="text-align: right;">24.4 MPa</td>
+</tr>
+<tr>
+<td>B • 75% on one disc, biased gaps</td>
+<td style="text-align: right;">30.4 MPa</td>
+<td style="text-align: right;">36.9 MPa</td>
+</tr>
+<tr>
+<td>B • one disc, biased gaps</td>
+<td style="text-align: right;">35.1 MPa</td>
+<td style="text-align: right;">43.2 MPa</td>
+</tr>
+</tbody>
+</table>
+<p>The original generator assumed 45 MPa allowable for PA6-CF. This is unverified for your filament, humidity, layer adhesion, heat and duty. Only about 4% nominal pressure margin remains in the last case. With contact over 70% of the width, the same force gives <strong>51.7 MPa</strong> by inverse square root scaling. Inspect actual contact across both discs. Correct alignment or unload the axis if contact is uneven.</p>
+<p>The <a href="inspection/contact.csv">sensitivity calculation</a> samples 361 input angles. It uses local Hertz line pressure with assumed elastic moduli of 4.5 GPa for polymer and 71 GPa for aluminium. It solves independent contact springs plus pin bending for the two interfaces separately. One gap decreases while others increase by 0, 0.04 or 0.06 mm. The assumed disc splits are sensitivity cases, not guaranteed bounds. A assumes 85% B efficiency. It includes 0.02 mm radial sleeve play. Estimated pin deflection reaches 0.11 mm, significant next to the gaps. It omits edge loading, nonlinear creep, actual position errors, full coupled equilibrium, bearing and carrier flexibility, impact, wear, fatigue and heat. The model differs from the reference generator.</p>
+<p><strong>Accuracy.</strong> The best-leverage approximation gives 0.50° or 4.8 mm at the tip on reversal. It includes sleeve play and excludes compliance, actual fits, manufacturing errors and the controller. A 1 mm target would require about 0.104° total. Measure both directions under load. Output encoder feedback helps track position but cannot eliminate physical free play.</p>
+<h2>03 • Print and finish</h2>
+<ol>
+<li>Print the four loose_4mm slices in trial first. These deliberately have extra clearance. Use the <a href="inspection/A_1_index.svg">A1</a>, <a href="inspection/A_2_index.svg">A2</a>, <a href="inspection/B_1_index.svg">B1</a> and <a href="inspection/B_2_index.svg">B2</a> templates from the arm side. Check the 100 mm scale bar at actual size.</li>
+<li>Keep discs flat in the supplied orientation. Use the filament manufacturer's drying, enclosure and conditioning guidance. A hardened 0.6 mm nozzle, 0.2 mm layers, at least eight walls and solid discs are trial settings. Inspect for voids and warping. Shrouds can be lighter.</li>
+<li>Choose one route per disc. Machine the finish_stock blank or use the nominal STL only if you can achieve the inspected final dimensions. Stock adds 0.25 mm normal to the tooth profile and leaves 0.25 mm radially inside the bores. Unfinished stock will bind. Add face allowance separately if required. Condition before finishing and remeasure after thermal exposure.</li>
+<li>Fixture by centre and indexed hole pattern. Finish the rim and bores from a common datum using nominal STEP. The DXFs use millimetre polylines and circles for CAM checks. Do not rescale individual parts independently.</li>
+<li>Target 0.070 mm radial ring gap and 0.060 mm radial output gap. STL minima were 0.0689 and 0.0595 mm. Allocate combined error including operating humidity and temperature. An initial inspection goal is under 0.03 mm total closure at either interface. Ordinary FDM can exceed this substantially. Rubbing or uncertain residual gap blocks loaded testing.</li>
+</ol>
+<h2>04 • Shop review before ordering</h2>
+<p><strong>Release condition.</strong> STEP shows basic sizes, theoretical edges and simplified tap drills. Define bearing fits, shoulders, corner relief, surface finish, axial retention, thread engagement and preload before ordering metal. Cam bearings, pilot bearings, input and interstage bearings and carrier pin joints need documented retention. Several seats are straight cylinders without snap-ring grooves. Do not rely on friction in nylon. Design positive retainers or qualified inserts for the chosen process, update mating parts and repeat interference and pull-out checks. This is a bench design, not a production drawing set.</p>
+<table>
+<thead>
+<tr>
+<th>Interface</th>
+<th>Nominal detail in mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M01 motor</td>
+<td>47.14 square, four M5 taps, Ø38.2 × 2 register. Verify actual Ø8 shaft with 0.5 flat and 21 projection before cutting A crank</td>
+</tr>
+<tr>
+<td>M01 and M03 frame</td>
+<td>Eight M8 on Ø126 at 22.5° start. Support both ends. Allow access to ties</td>
+</tr>
+<tr>
+<td>M02</td>
+<td>Six blind ring bores on motor side, nine on arm side. Zero angle on +X</td>
+</tr>
+<tr>
+<td>M03 and M04</td>
+<td>Two 6010 bearing envelopes 50 × 80 × 16, centres 20 apart. PCD94, six M5 × 16 flush screws. Check head clearance</td>
+</tr>
+<tr>
+<td>M05, M06, M07</td>
+<td>Matched 4 mm inner and outer spacers and selective 6 mm clamp ring. Verify stack to prevent unintended preload</td>
+</tr>
+<tr>
+<td>M08 to hub</td>
+<td>Ø22 pilot. Six M6 × 25 socket head screws on Ø35. Check bottoming before tightening</td>
+</tr>
+<tr>
+<td>Arm to M08</td>
+<td>Eight M8 blind taps, 11 thread depth target, Ø98 circle from 22.5°. Keep access to the parking port at X +47, Y 0</td>
+</tr>
+<tr>
+<td>Ties</td>
+<td>Eight M6 × 276 rods, sixteen nuts and washers, eight matched tubes per stage. Clamp through tubes</td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="parts.csv">parts</a>, <a href="hardware.csv">additional hardware</a> and <a href="placement.csv">placement translations</a>. Positive Z runs toward the arm. M01 spans −18 to 0, A 0 to 56, M02 56 to 76, B 76 to 224 and M08 268 to 284. Rod ends are −29 and 247. Roller dimensions apply after coating. Validate the 0.04 mm diametral sleeve fit with the actual ground shafts under heat, contamination and load.</p>
+<h2>05 • Dry assembly sequence</h2>
+<ol>
+<li>Establish common plate datums. Inspect the paired ring bores, tie lengths and axial stops. Match-ream bridge and carrier patterns. Select appropriate locating and removable fits for the stationary shafts. Check the stack closes without bottoming pins.</li>
+<li>Trial-fit A to the motor and B to the A double-D socket. Check runout, axial float and extraction. Confirm crank phase at 180°. The local crank STEP frames start at the motor end.</li>
+<li>Build each rotating cartridge in a fixture. Slide the rear bridge over the input end. Fit each bearing-equipped disc from its own end of the crank. Fit two 61807 per disc flush at the two faces. A bearings are adjacent. B has a 46 mm clear inner span. Apply fitting force only to the ring being fitted.</li>
+<li>At the shown phase the motor-side disc centre is +6 on X and the arm-side centre is −6. Align the hole patterns about their respective centres. Disc 2 includes its tooth phase. Do not rotate it a second time. Slide the paired output sleeves with 0.5 mm separators into the bores on temporary guides. Pass the six carrier pins through the sleeves into the bridge. Locate the shaft nose in the 6002 pilot. Check end float and retention before removing guides.</li>
+<li>Fit the stationary ring around each cartridge with parallel axles. From the motor side each axle carries the 7.2 mm fence, first sleeve, 0.5 mm separator, second sleeve and 17.2 mm fence. Sleeves are 15.3 mm long on A and 61.3 on B. Keep adhesive off moving surfaces.</li>
+<li>Fit M01 and the input 6004. Bring A, its shroud and tubes together with M02 and its 6010. Engage B through the double-D without axial force. Add B, its shroud, tubes and M03. Fit the pair of 6010s, matched spacers, keeper, clamp ring and flange. Verify bearing adjustment and end float separately from tie preload. Tighten the ties progressively in a cross pattern to reviewed loads. Check free motion after each step.</li>
+<li>S01 is a separate Ø8 parking tool. At the aligned position with power isolated, the axis stopped and the arm independently supported, insert through M08 and M04 into M03. Provide mating fixture access and an interlock preventing startup while inserted. Store separately. It has no automatic action or certified holding rating.</li>
+</ol>
+<h2>06 • Acceptance before carrying an arm</h2>
+<p><strong>Do not suspend the arm from this prototype.</strong> Provide independent gravity protection for the actual frame. Specify a spring-applied power-off brake for the worst torque, stop energy and duty, plus a secondary catch independent of the drivetrain. A motor brake alone cannot catch a downstream break. The brake, catch, controller interlock and frame are external requirements. Keep people clear of the fall and pinch zones.</p>
+<ul>
+<li>Have a mechanical reviewer check the fixture, material data, shaft transitions, retention, expansion and fit drawings. Verify frame deflection from reducer weight and motor reaction. Resolve every bearing's combined radial, moment and axial loads using the real offsets and duty. Bearing count alone cannot validate a joint.</li>
+<li>With the motor disconnected and mechanism guarded, hand-turn at least 40 input revolutions in each direction. Check for one output revolution, tight spots, migrating pins or axial movement. Record breakaway torque and flange end float.</li>
+<li>Use a restrained bench dynamometer with torque limiting, guarding and emergency stop. Start unloaded. Record speed, torque, current, temperature, play and movement. Stop on rubbing, seizure, loose joints, increased drag, abnormal heating, debris or lost steps. Increase only through approved test steps. Include both directions, starts, reversals and dwell.</li>
+<li>Verify continuous 14.5 N·m at the intended duty and ambient conditions. Inspect contact width. Reserve 22 N·m for separate controlled qualification after lower loads and retention pass. Verify no permanent deformation or change in play. Repeat after humidity exposure, creep dwell and representative endurance cycling. No lifetime is claimed.</li>
+<li>Use a captive surrogate load to test power loss, brake, catch and controller faults. Keep the actual arm supported until all acceptance criteria and review pass. Use <a href="inspection/bench_log.csv">the test record</a>.</li>
+</ul>
+<h2>07 • Evidence and references</h2>
+<p>The <a href="inspection/static.txt">static report</a> covers 196 STEP solids at one position. <a href="inspection/geometry.txt">Motion checks</a> use actual disc STL outlines at each half degree of input rotation over one output revolution per stage separately. These checks exclude out-of-plane errors, deflection and unmodeled hardware. The <a href="source/REBUILD.txt">source notes</a> explain regeneration.</p>
+<p>This independent implementation uses the application in <a href="https://github.com/moaaz9222/nema23-40to1-cycloidal-gearbox/tree/fefd04ad34af45ee2d69da8ba606ef6f44ce592c">the reference repo at fefd04a</a> and its <a href="https://github.com/moaaz9222/nema23-40to1-cycloidal-gearbox/blob/fefd04ad34af45ee2d69da8ba606ef6f44ce592c/generate_40to1_design.py#L42-L50">45 MPa material assumption</a>. Further reading includes <a href="https://www.mdpi.com/2076-3417/9/19/4099">cycloidal profile and load analysis</a>, <a href="https://www.skf.com/group/products/super-precision-bearings/principles/bearing-selection-process/bearing-interfaces/axial-location-of-bearing-rings">SKF bearing location guidance</a> and <a href="https://www.mayr.com/en/lp/robotics-and-automation">spring-applied brake applications</a>.</p></main></html>

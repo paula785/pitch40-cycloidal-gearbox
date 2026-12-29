@@ -1,0 +1,2 @@
+196 valid solids in assembly STEP. 552 pairs with overlapping bounding boxes evaluated with OCCT. 0 common volumes above 0.0001 mm^3 at the exported phase. Nominal sizes, no fit offsets, threads, omitted hardware or external interfaces tested.
+[]

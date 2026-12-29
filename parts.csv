@@ -1,0 +1,59 @@
+ID,Count,Route,Material,Detail,Envelope cm3 each
+M01_motor_plate,1,metal,7075-T6,"4x M5 motor, 8x M8 frame PCD126, 6004 seat from inside",561.56
+H01_input,1,buy,sealed ball bearing,"6004 envelope, check shoulders and fits with supplier",12.86
+M02_bulkhead,1,metal,7075-T6,A rear pattern / B front pattern. 6010 from B side,488.05
+H02_interstage,1,buy,sealed ball bearing,"6010 envelope, check shoulders and fits with supplier",49.01
+M03_nose_plate,1,metal,7075-T6,Two 6010. 6x M5 keeper PCD94. 8x M8 frame PCD126 from front,461.02
+M04_outer_keeper,1,metal,7075-T6,6x M5x16 flush 90-degree countersunk,19.12
+H03_output,1,buy,sealed ball bearing,"6010 envelope, check shoulders and fits with supplier",49.01
+H04_output,1,buy,sealed ball bearing,"6010 envelope, check shoulders and fits with supplier",49.01
+M05_inner_spacer,1,metal,Q&T alloy steel,"Match spacer lengths, do not preload by guess",1.97
+M06_outer_spacer,1,metal,Q&T alloy steel,Ground matched pair with M05,2.84
+M07_clamp_ring,1,metal,Q&T alloy steel,Selective grind for axial capture by M08,2.95
+M08_arm_flange,1,metal,7075-T6,"PCD35 6x M6x25 socket screws, PCD98 8x M8 tapped depth 11 for arm",169.12
+A_shell,1,print,"PA6-CF, conditioned",Nonstructural shroud. 0.2 end clearance each side,105.84
+A_tie_tube,8,metal,7075-T6,OD10 ID6.7 precision compression tube,2.42
+A_ring_axle,6,metal,ground hardened steel,"14x8 ground, 7.8 engagement each end",7.42
+A_rear_fence,6,metal,"7075-T6 hardcoat, lubricated",OD20 ID14.16 ring spacer,1.13
+A_front_fence,6,metal,"7075-T6 hardcoat, lubricated",OD20 ID14.16 ring spacer,2.69
+A_bridge,1,metal,7075-T6,"Ream with carrier, secured to tips of the six pins",34.51
+A_drive_pin,6,metal,ground hardened steel,"14x8, 6 through bridge, 15.8 in carrier. Retained fits",5.58
+A_1_disc,1,print,"PA6-CF, conditioned",Final geometry. Disc 1 is motor side,135.34
+A_1_ring_roller,6,metal,"7075-T6 hardcoat, lubricated","OD22 ID14.04, free sleeve",3.45
+A_1_output_roller,6,metal,"7075-T6 hardcoat, lubricated","OD18 ID14.04, free sleeve",1.52
+A_1_cam_1,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+A_1_cam_2,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+A_2_disc,1,print,"PA6-CF, conditioned",Final geometry. Disc 2 is arm side,135.34
+A_2_ring_roller,6,metal,"7075-T6 hardcoat, lubricated","OD22 ID14.04, free sleeve",3.45
+A_2_output_roller,6,metal,"7075-T6 hardcoat, lubricated","OD18 ID14.04, free sleeve",1.52
+A_2_cam_1,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+A_2_cam_2,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+A_ring_shim,6,metal,"7075-T6 hardcoat, lubricated",OD17.6 ID14.2 thrust separator,0.04
+A_output_shim,6,metal,"7075-T6 hardcoat, lubricated",OD17.6 ID14.2 thrust separator,0.04
+A_crank,1,metal,Q&T alloy steel,"One piece, two journals D35 at +/-6; D15 pilot; 8 D motor bore, verify actual shaft",35.72
+A_carrier,1,metal,7075-T6,D32 pilot seat; D14 through pin bores; AF15 double-D through to pilot pocket,169.71
+A_pilot,1,buy,sealed ball bearing,"6002 envelope, check shoulders and fits with supplier",5.65
+B_shell,1,print,"PA6-CF, conditioned",Nonstructural shroud. 0.2 end clearance each side,280.97
+B_tie_tube,8,metal,7075-T6,OD10 ID6.7 precision compression tube,6.41
+B_ring_axle,9,metal,ground hardened steel,"14x8 ground, 7.8 engagement each end",16.96
+B_rear_fence,9,metal,"7075-T6 hardcoat, lubricated",OD20 ID14.16 ring spacer,1.13
+B_front_fence,9,metal,"7075-T6 hardcoat, lubricated",OD20 ID14.16 ring spacer,2.69
+B_bridge,1,metal,7075-T6,"Ream with carrier, secured to tips of the six pins",34.51
+B_drive_pin,6,metal,ground hardened steel,"14x8, 6 through bridge, 15.8 in carrier. Retained fits",15.12
+B_1_disc,1,print,"PA6-CF, conditioned",Final geometry. Disc 1 is motor side,595.1
+B_1_ring_roller,9,metal,"7075-T6 hardcoat, lubricated","OD22 ID14.04, free sleeve",13.81
+B_1_output_roller,6,metal,"7075-T6 hardcoat, lubricated","OD18 ID14.04, free sleeve",6.11
+B_1_cam_1,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+B_1_cam_2,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+B_2_disc,1,print,"PA6-CF, conditioned",Final geometry. Disc 2 is arm side,594.66
+B_2_ring_roller,9,metal,"7075-T6 hardcoat, lubricated","OD22 ID14.04, free sleeve",13.81
+B_2_output_roller,6,metal,"7075-T6 hardcoat, lubricated","OD18 ID14.04, free sleeve",6.11
+B_2_cam_1,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+B_2_cam_2,1,buy,sealed ball bearing,"6807 / 61807 envelope, check shoulders and fits with supplier",5.41
+B_ring_shim,9,metal,"7075-T6 hardcoat, lubricated",OD17.6 ID14.2 thrust separator,0.04
+B_output_shim,6,metal,"7075-T6 hardcoat, lubricated",OD17.6 ID14.2 thrust separator,0.04
+B_crank,1,metal,Q&T alloy steel,"One piece, two journals D35 at +/-6; D15 pilot; 20 double-D AF15",125.76
+B_carrier,1,metal,7075-T6,D32 pilot seat; D14 through pin bores; PCD35 6x M6 tapped depth 18,223.74
+B_pilot,1,buy,sealed ball bearing,"6002 envelope, check shoulders and fits with supplier",5.65
+H05_tie_rod,8,buy,grade 8.8 or higher,"M6x276 threaded rod, nut and washer both ends",7.8
+S01_park_pin_REMOVABLE,1,metal,Q&T alloy steel,"D8 x 35 working length, D16 x 7 head. Parked position only, store separately",3.17

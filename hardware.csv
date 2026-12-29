@@ -1,0 +1,15 @@
+Unmodeled item,Qty,Interface,Selection check
+M6 nuts,16,H05,Match tie grade and prove retention
+M6 flat washers,16,H05,Use OD12 or less and seat fully
+M5x16 flat head 90 degrees,6,M04 to M03,Head flush and clear of flange
+M6x25 socket head,6,M08 to B carrier,Check tap bottom and clamp length
+Motor M5 bolts,4,NEMA 23 to M01,Length from actual motor flange plus reviewed engagement
+Frame M8 fasteners,16,M01 and M03,Account for actual bracket thickness and blind holes
+Arm M8 fasteners,8,M08,Choose from actual arm fixture and blind holes
+Retainers and shims,TBD,Cams carriers pilot and shaft seats,Choose with bearing supplier before machining
+Compatible lubricant and guards,TBD,Sleeves and interface,Check polymer coating and temperature limits
+NEMA 23 motor and driver,1 set,M01,Verify 8 mm shaft profile and running curve
+Spring-applied brake and controller,1 set,External,Independently sized and validated
+Secondary catch and rigid frame,1 set,External,Independent load path and fixture review
+Output encoder and overload monitoring,1 set,External,Verify lost motion and position error
+Parking pin interlock,1 set,External,Block motor startup while parking pin fitted

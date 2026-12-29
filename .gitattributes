@@ -1,0 +1,7 @@
+* -text
+*.stl binary
+*.zip binary
+*.png binary
+*.step -diff
+*.dxf -diff
+Pitch40.html -diff

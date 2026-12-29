@@ -1,0 +1,15 @@
+Pitch40 R1 | Rebuild in a copy. Scripts overwrite matching exports.
+Tested with 64-bit CPython 3.10 on Windows. Use an isolated environment.
+Install requirements.txt then run these from the package root.
+
+python source/build.py --mesh
+python source/static.py
+python source/check.py
+python source/screen.py
+python source/templates.py
+python source/viewer.py
+
+The --mesh switch writes visualization meshes to a folder called review beside the package root. It must be used for the viewer. Without that switch build.py still exports all manufacturing geometry.
+The static check may take several minutes. The viewer needs a modern WebGL 2 browser and native gzip decompression. It works offline.
+The SVG templates are for phase identification and the DXFs for nominal disc outlines. The 3D STEP solids control. placement.csv follows local part origins rather than centres of volume. The STEP is a geometry compound, without CAD mates. Use individual solids and the ID map for editing.
+This is specific to revision 1. Do not assume the axial locations, retention allowances, templates, torque screen, rod lengths and viewer ratios adapt automatically to different parameters. Repeat all checks and re-review the engineering interfaces after changes. The written guide, preview and hardware list are static documents.
