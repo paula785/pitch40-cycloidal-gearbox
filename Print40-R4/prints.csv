@@ -1,0 +1,26 @@
+STL file,Copies,Notes
+M_mount.stl,1,47.14 square. Mount nut seats up.
+A_sun.stl,1,Sun up. Hub pilot and motor tip relief down.
+M_shroud.stl,1,Slide over installed drive.
+A_ring.stl,1,84 internal teeth. Use clocking template.
+A_bridge.stl,1,Posts up. Nut traps on back. Confirm post straightness.
+A_shim_rear.stl,3,0.60 thrust shim. Flat. Check inner race only.
+A_shim_front.stl,3,0.60 thrust shim. Flat. Check inner race only.
+A_planet.stl,3,36 teeth. Two flush 608 seats.
+A_carrier.stl,1,Journal up. Pin pockets down. Integral B sun.
+A_cup.stl,1,Bearing seat up. Clear all seat edges.
+B_ring.stl,1,64 internal teeth. Use clocking template.
+B_bridge.stl,1,Posts up. Nut traps on back. Confirm post straightness.
+B_shim_rear.stl,4,0.60 thrust shim. Flat. Check inner race only.
+B_shim_front.stl,4,0.60 thrust shim. Flat. Check inner race only.
+B_planet.stl,4,24 teeth. Two flush 608 seats.
+B_carrier.stl,1,Journal up. Pin pockets down. Keep four M5 nuts in rear.
+B_cup.stl,1,Bearing seat up. Clear all seat edges.
+A_keeper_shim.stl,1,Thrust washer under retaining ring. Check race contact.
+A_divider.stl,1,Eight B nuts behind. Eight A nuts in front.
+B_race_inner.stl,1,Match outer spacer height.
+B_race_outer.stl,1,Match inner spacer height.
+N_sleeve.stl,1,Seat only against inner race.
+B_lid.stl,1,Frame nut seats face cup. Counterbores face out.
+N_flange.stl,1,84 OD. Print socket up. 4 M6 on 68 PCD.
+H_button.stl,28,5 x 6 printed alignment button.

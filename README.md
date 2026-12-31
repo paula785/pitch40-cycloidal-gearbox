@@ -1,3 +1,17 @@
+# Print40 R4 | 40:1 printable NEMA 23 gearbox
+
+**[Download R4](downloads/Print40-R4.zip)** | [Print the fit kit first](downloads/Print40-R4-fit-kit.zip) | [Browse the design](Print40-R4/) | [Assembly STEP](Print40-R4/assembly/Print40-R4.step)
+
+R4 combines an 8:1 planetary stage and a 5:1 stage in a 120 mm diameter housing. It measures 206 mm from motor face to output face and weighs an estimated 2.31 kg without the motor. Every custom part is 3D printed. The metal hardware uses stock sizes.
+
+![Print40 R4 cutaway with both planetary stages and the output flange](Print40-R4/cutaway.png)
+
+**Bench prototype only.** R4 has passed digital geometry checks. Its load capacity and endurance remain unverified. Confirm stock parts and mounting dimensions before printing. Keep gravity loads independently supported.
+
+Extract the full package and open **Print40-R4/Viewer.html** locally to explore the assembly. See the [build guide](Print40-R4/BUILD.md), [Egypt sourcing notes](Print40-R4/BUY.md), [print quantities](Print40-R4/prints.csv), [hardware list](Print40-R4/stock.csv) and [engineering comparison](Print40-R4/ENGINEERING.md).
+
+---
+
 # Print40 R3 Â· Integrated and modular builds
 
 **[Download R3](downloads/Print40-R3.zip)** Â· [Fit kit](downloads/Print40-R3-fit-kit.zip) Â· [Assembly](Print40-R3/ASSEMBLY.md) Â· [Egypt sourcing](Print40-R3/EGYPT.md) Â· [Design checks](Print40-R3/ENGINEERING.md)

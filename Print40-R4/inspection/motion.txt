@@ -1,0 +1,16 @@
+A sun 12, planet 36, fixed ring 84, counts 3, module 1.12, face 18.6 mm, stage 8:1
+Per motor revolution: sun 1, carrier 0.125, planet spin -0.166667.
+Nominal external pitch contact ratio 1.286, ignores fillets and tolerances.
+Sun simplified root chord 1.579 mm, full tooth lever 2.195 mm.
+B sun 16, planet 24, fixed ring 64, counts 4, module 1.50, face 48.6 mm, stage 5:1
+Per motor revolution: sun 0.125, carrier 0.025, planet spin -0.041667.
+Nominal external pitch contact ratio 1.256, ignores fillets and tolerances.
+Sun simplified root chord 2.567 mm, full tooth lever 3.060 mm.
+Mesh lash only at 550 mm radius: 2.92 mm. Excludes load deflection and all interfaces.
+40 input turns = one forward output turn. Kinematic check only.
+Drive width gap 0.04, centred free reversal 0.94 mm at 550 mm, linearized.
+Two loaded lugs, nominal face pressure at 22 Nm 9.40 MPa. Root nominal average shear 6.11 MPa.
+Drive width gap 0.08, centred free reversal 1.87 mm at 550 mm, linearized.
+Two loaded lugs, nominal face pressure at 22 Nm 9.40 MPa. Root nominal average shear 6.11 MPa.
+Drive width gap 0.16, centred free reversal 3.74 mm at 550 mm, linearized.
+Two loaded lugs, nominal face pressure at 22 Nm 9.40 MPa. Root nominal average shear 6.11 MPa.
