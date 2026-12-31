@@ -1,0 +1,51 @@
+ID,Qty,Route,Specification,Estimated grams each
+M_mount,1,print,47.14 square. Nut seats up.,51.1
+M_mount_nuts,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+M_steel_hub,1,buy,"Stock 8 mm bore hub OD32 x 13, 16 boss, four plain 4 through on 24 PCD allowing M4 with set screws. Centre in assembly jig.",28.39
+M_adapter_screw,4,buy,M4 x 10 socket cap DIN 912,2.19
+M_adapter_nut,4,buy,M4 DIN 934 hex nut AF7 height 3.2,0.75
+A_sun,1,print,"Flat hub seat down, 8 mm journal up. Use centring jig.",11.05
+M_shroud,1,print,Slide on after motor hub alignment.,89.26
+H_key,2,print,5 square alignment bar. Print flat. Check straightness.,5.28
+A_tie,8,buy,M5 x 100 socket cap DIN 912,17.62
+B_tie,8,buy,M5 x 120 socket cap DIN 912,20.7
+A_tie_nut,8,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+B_tie_nut,8,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+A_ring,1,print,63 internal teeth. Align to clocking sheet.,205.52
+A_bridge,1,print,Posts and raised inner-race pads up. Check nut pocket bridges.,46.15
+A_cage_nut,3,buy,M4 DIN 934 hex nut AF7 height 3.2,0.75
+A_cage_screw,3,buy,M4 x 45 socket cap DIN 912,5.64
+A_axle,3,buy,"Stock parallel pin 8 x 40 steel, smooth full land, slip fit to actual 608",15.77
+A_planet_bearing_rear,3,buy,608 radial ball bearing 8 x 22 x 7,11.53
+A_planet_bearing_front,3,buy,608 radial ball bearing 8 x 22 x 7,11.53
+A_planet,3,print,27 teeth. Two flush 608 bearings.,22.0
+A_plate,1,print,Print pads up. Install pads toward planets. Align bearing seat with carrier.,29.02
+A_pilot,1,buy,608 radial ball bearing 8 x 22 x 7,11.53
+A_carrier,1,print,Journal up. Front pilot bearing seats 1.90 into rear face.,93.58
+A_cup,1,print,Bearing seat up.,72.07
+B_ring,1,print,48 internal teeth. Align to clocking sheet.,320.22
+B_bridge,1,print,Posts and raised inner-race pads up. Check nut pocket bridges.,52.38
+B_cage_nut,4,buy,M4 DIN 934 hex nut AF7 height 3.2,0.75
+B_cage_screw,4,buy,M4 x 75 socket cap DIN 912,8.6
+B_axle,4,buy,"Stock parallel pin 8 x 70 steel, smooth full land, slip fit to actual 608",27.59
+B_planet_bearing_rear,4,buy,608 radial ball bearing 8 x 22 x 7,11.53
+B_planet_bearing_front,4,buy,608 radial ball bearing 8 x 22 x 7,11.53
+B_planet,4,print,18 teeth. Two flush 608 bearings.,40.47
+B_plate,1,print,Print pads up. Install pads toward planets. Align bearing seat with carrier.,29.49
+B_pilot,1,buy,608 radial ball bearing 8 x 22 x 7,11.53
+B_carrier,1,print,Journal up. Front pilot bearing seats 1.90 into rear face.,133.96
+B_cup,1,print,Bearing seat up.,123.75
+A_support,1,buy,61907 radial ball bearing 35 x 55 x 10,70.67
+A_divider,1,print,Eight B nuts behind. Eight A nuts in front.,52.8
+B_inner,1,buy,61810 radial ball bearing 50 x 65 x 7,47.41
+B_outer,1,buy,61810 radial ball bearing 50 x 65 x 7,47.41
+B_race_inner,1,print,Match outer spacer height.,1.27
+B_race_outer,1,print,Match inner spacer height.,1.46
+N_sleeve,1,print,Inner race only.,6.35
+B_frame,1,print,Full-depth M5 hex pockets. Lid retains nuts.,34.15
+B_lid,1,print,Counterbores face out.,65.78
+B_frame_nuts,8,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+N_clamp_nuts,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+N_clamp_screw,4,buy,M5 x 70 socket cap DIN 912,13.0
+N_flange,1,print,84 OD. Print socket up. 4 M6 on 68 PCD.,79.95
+N_arm_nuts,4,buy,M6 DIN 934 hex nut AF10 height 5,2.29

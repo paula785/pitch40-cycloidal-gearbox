@@ -1,0 +1,351 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Print40 R5 · Workshop guide</title><style>
+*{box-sizing:border-box} body{margin:0;background:#edf3f5;font:16px/1.62 system-ui,sans-serif;color:#193541}nav{position:sticky;top:0;z-index:3;background:#083c49;color:white;padding:15px 5%;display:flex;align-items:center;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}nav b{margin-right:auto;letter-spacing:1px}article{max-width:1040px;padding:2% 5% 4%;margin:32px auto;background:white;scroll-margin-top:100px}h1,h2,h3{line-height:1.19;color:#104356}h1{font-size:clamp(26px,4vw,37px)}h2{margin-top:40px}a{color:#00696a;text-underline-offset:3px}img{width:100%;display:block}table{border-collapse:collapse;display:block;overflow:auto;width:100%;font-size:14px}th,td{padding:10px 14px;text-align:left;border:1px solid #c8dce1}tr:nth-child(even){background:#f0f6f6}th{background:#145267;color:white}li{margin-bottom:9px}pre{background:#f0f6f6;padding:18px;overflow:auto} .stages{display:flex;gap:1%}.stages img{width:49.5%} .badge{color:#ac4b12;font-size:13px;letter-spacing:1.8px;font-weight:bold} @media(max-width:680px){nav{position:static;gap:12px}article{margin:12px auto}.stages{display:block}.stages img{width:100%}} @media print{nav{display:none}article{break-before:page;margin:0;padding:0}body{background:white;font-size:11pt}h1,h2{break-after:avoid}tr{break-inside:avoid}}
+</style><nav><b>PRINT40 &nbsp; / &nbsp; R5</b><a href="#README">Overview</a><a href="#BUILD">Assembly</a><a href="#BUY">Purchasing</a><a href="#ENGINEERING">Calculations</a><a href="#REBUILD">Rebuild</a><a href="#lists">Parts</a></nav><article id="README"><div class="badge">WORKSHOP GUIDE &nbsp; / &nbsp; BENCH PROTOTYPE</div><h1>Print40 R5  |  Supported planetary reducer</h1>
+<p><strong>40:1 · Ø120 housing · 244.5 mm motor face to output · 2.75 kg estimated.</strong> This is a development unit for a guarded fixed bench. No verified lifting capacity, fatigue life, accuracy or efficiency. Do not use it to restrain a gravity-loaded arm.</p>
+<p><img alt="Cutaway of the two planetary stages" src="cutaway.png" /></p>
+<h3>First steps</h3>
+<ol>
+<li>Open <a href="Viewer.html">Viewer.html</a> locally in a WebGL2 browser. Select A or B to see the gearing, or run 40 input revolutions. Use the <a href="assembly/Print40-R5.step">assembled STEP</a> for fit planning.</li>
+<li>Check <a href="#BUY">hardware availability</a> and <a href="#BUILD">mounting dimensions</a> first. The motor is a NEMA 23 with an 8 mm shaft. The rotating output is an Ø84 flange, four M6 on Ø68. The stationary mounting pattern is eight M5 on Ø95.</li>
+<li>Print the <a href="fit/">fit kit</a> in stages. Check the actual stock parts, printed fits and tooth mesh. Use <a href="prints.csv">prints.csv</a> only after fitting. All custom parts are FDM. All metal items are unmodified stock.</li>
+<li>Read the <a href="#ENGINEERING">engineering review</a> before a load experiment. Record observations in <a href="bench.csv">bench.csv</a>. No motor, brake, guard, arm bracket or external mounting screws are included.</li>
+</ol>
+<h3>What is new</h3>
+<table>
+<thead>
+<tr>
+<th>Change since R4</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both suns now extend into 608 pilots in their moving carriers</td>
+<td>No unsupported free tips. Fit and coaxiality are critical</td>
+</tr>
+<tr>
+<td>9 / 27 / 63 teeth in A and 12 / 18 / 48 in B</td>
+<td>Wider tooth tips on both stages. Nominal contact ratios are lower</td>
+</tr>
+<tr>
+<td>Plate-mounted thrust pads and long alignment keys</td>
+<td>29 printed pieces across 23 standard STL files. No loose thrust shims, printed buttons or circlip</td>
+</tr>
+<tr>
+<td>Wider gears and thicker carriers</td>
+<td>More calculated contact margin, with 38.5 mm and about 0.43 kg added</td>
+</tr>
+<tr>
+<td>Recessed output fasteners and interchangeable four-lug socket</td>
+<td>10 mm gap for a separate frame, 0.06 mm default total slot clearance</td>
+</tr>
+</tbody>
+</table>
+<p>Use <a href="BOM.csv">BOM.csv</a> for parts and mass, <a href="stock.csv">stock.csv</a> for purchases, <a href="selection/">selection</a> for replacements and <a href="source/">source</a> to modify the design. <a href="#REBUILD">Rebuild and validation instructions</a> describe the tests and CAD export. The design is a self-contained assembly. Do not swap R4 and R5 files even where names match.</p><div class="stages"><img alt="Stage A" src="mode2.png"><img alt="Stage B" src="mode3.png"></div></article><article id="BUILD"><div class="badge">WORKSHOP GUIDE &nbsp; / &nbsp; BENCH PROTOTYPE</div><h1>Building Print40 R5</h1>
+<p><strong>Prototype only.</strong> Use a fixed guarded test stand. A real joint needs independent support, a brake or positive mechanical restraint for loss of power, a guard and a load-specific review. No robot attachment is assumed. The output is a flange, not a NEMA 23 shaft replacement.</p>
+<p>Dimensions are millimetres. Look from the output toward the motor, with +X to the right. Positive Z runs toward you, starting at the motor face. All installed dimensions are nominal. Check every fit on the cooled and conditioned material before closing a stage.</p>
+<h2>1. Print in this order</h2>
+<ol>
+<li>Start with gauges 01, 02 and 10 for motor, arm and frame. The Ø84 arm template has four Ø6.6 holes on Ø68. The frame template is eight Ø5.44 holes on Ø95. Confirm the two patterns and the Ø120 housing physically fit. Do not print production gears until the support hardware is in hand.</li>
+<li>Check the stock hub with 03 and 15. Confirm a real screw passes each of the four holes. The hub and A_sun base must both slip into the same circular jig without rocking. Use 13 for the small nut sockets and 04 for the axle. Test 05 with 608 bearings, 06/07 for the 61907, 11/12 for the 61810s and 14 for the small pilot journals. Verify the shoulders touch only the intended race. Reject loose or distorted bearing seats. Check local press requirements with the supplier. Do not force a bearing through the balls.</li>
+<li>Test 08 against each 09 socket. Choose the smallest total slot clearance that seats reliably by hand without cracking. Use 16 and 17 to check the alignment keys. Print long keys flat with no bow. The longest part needs 205 mm of usable bed length plus any brim. The largest circular jig is Ø126.</li>
+<li>For each stage use its test jig with a 3 mm ring, one 3 mm sun and three A or four B matching planet slices. Let the ring rotate in the rim and turn the sun by hand. With carrier fixed this checks mesh freedom only. See the <a href="inspection/A_clocking.svg">A</a> and <a href="inspection/B_clocking.svg">B</a> sheets. Print at actual size and check the 100 mm bar. Try standard first, 0.18 if binding or 0.09 only after measuring excessive clearance. The numbers describe the theoretical total transverse clearance per mesh. Use the whole matching set in that stage. Do not change the sun or ring to tune backlash.</li>
+<li>Follow <a href="prints.csv">prints.csv</a>. STL orientations are ready for the bed. The journal points up on both carriers. Plate pads and bridge posts also print up. Flip the plates during assembly. The output flange socket prints upward. Only production STLs go into the reducer. The files in selection replace their namesakes when deliberately selected. Exclude the fit jigs and all alternatives from the standard count.</li>
+</ol>
+<h2>2. Calibrate the print process</h2>
+<p>The proposed grade is <a href="https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-PA612-CF15_V1.1_EN.pdf">Fiberon PA612-CF15</a>. Use a hardened 0.6 mm nozzle, a compatible hot end and dry feed. Follow the current supplier sheet and printer limits. The sheet specifies 250–300 °C nozzle, 40–50 °C bed, fan off, drying at 100 °C for 10 h and annealing at 100 °C for 16 h for the tested conditioning. Use appropriate dedicated equipment, ventilation and material handling. Measure after all thermal and moisture conditioning. Never anneal an assembly.</p>
+<p>Start with variable-width perimeters, 0.62 mm nominal extrusion width, six walls and solid infill. Check perimeter continuity at every tip. Use 0.20 mm layers on parts with even tenths. On A_sun, A_carrier, B_carrier, A_divider and N_flange check the fine layer schedule in the engineering notes. Seats and shoulder heights are more important than global scale. Tune holes and extrusion independently. Inspect the nine files flagged in <a href="inspection/roofs.csv">roofs.csv</a>, especially recessed nut floors and bearing lands. A toolpath generated without support does not prove that a physical bridge will be flat. Use removable local support if needed and recheck fits. Discard warped parts or damaged roots.</p>
+<h2>3. Prepare the rotating cages</h2>
+<p>Use <a href="Viewer.html">Viewer.html</a> for orientation. The rear is the motor end. Each stage has a bridge with tall columns, a thin plate with integral pads and a thicker carrier with a journal. Dry-build the stack and check the 608 pilot OD seats across the plate and carrier without a step. The receiving plate has a through opening. The deeper member has a 1.90 mm pocket. Confirm a pilot bearing is retained and the adjacent sun turns without binding.</p>
+<ol>
+<li>Seat a 608 flush in each end of every planet. Install three Ø8 × 40 pins in the A bridge, four Ø8 × 70 in B. The rear pocket is 5.2 deep below the bridge face, with another 0.8 of raised land. Each pin end has a nominal 5 mm engagement measured from the plate face. Seat the M4 cage nuts in the rear pockets.</li>
+<li>Slide planets onto the pins. Their inner races contact the raised lands when displaced axially. Fit the thin plate with its pads facing the planets. No separate thrust washers. Check nominal 0.4 total axial freedom and verify the outer races and shields do not rub the pads.</li>
+<li><strong>B only.</strong> Seat four M5 output nuts in the thin plate through hexagons, flush against the carrier side when assembled. Retain them temporarily during handling so none can fall into the gears. Verify a screw reaches each nut before closing the cage. The front 608 pilot is distinct from the planet bearings.</li>
+<li>With the centre pilot installed, close each cage using the three M4 × 45 screws from the A carrier side or the four M4 × 75 from B. Support the correct races during assembly. Seat evenly without crushing the polymer. Check heads below the front face and screw ends clear of the rear. Spin each planet and check end play before loading the housing. No tightening torque for a steel joint should be assumed valid for these seats.</li>
+<li>On the rightmost A planet at home, one tooth points right toward the ring and its opposite space faces the sun tooth. Stage A has odd planet tooth count. For B a space faces the sun and the opposite space faces the ring. The home sun tooth points to +X in both cases. Use the clocking templates and check all planets can mesh simultaneously. Never draw a misphased cage into place with bolts.</li>
+</ol>
+<h2>4. Close the housing</h2>
+<table>
+<thead>
+<tr>
+<th>Z</th>
+<th>Component and operation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–7</td>
+<td>Seat the four M5 nuts and mount M_mount to the NEMA 23 on a 47.14 square. Confirm the Ø38.30 pilot seat. The two long keys begin near Z4. Insert them progressively as the stack grows</td>
+</tr>
+<tr>
+<td>8.5–29</td>
+<td>Centre the metal hub and flat sun base in the removable 15 jig. Four M4 × 10 screws enter from the motor side into nuts facing the teeth. See <a href="#BUY">M3 option</a> if necessary. Remove the jig. Fit the hub at Z8.5 with the front face at Z21.5. The shaft must end short of this flat face. Confirm the set screws land on the actual shaft and flat. Measure sun runout</td>
+</tr>
+<tr>
+<td>7–29.6</td>
+<td>Fit M_shroud over the drive. The eight rear M5 × 100 tie screws will seat on Z0 and project 5 mm behind it</td>
+</tr>
+<tr>
+<td>29.6–80.2</td>
+<td>Fit A_ring and the A cage. Bridge rear Z30, thin plate main face Z67 and A_carrier rear Z72.2. Guide the A sun tip into the centre 608. Rotate by hand throughout</td>
+</tr>
+<tr>
+<td>80.2–91.8</td>
+<td>Install the 61907 in A_cup from the front. Guide the cup over the integral B sun. Check both race seats at Z81.8. The rear carrier shoulder limits forward motion. The A sun pilot shoulder limits rearward travel through the pilot and hub. Check end float without preloading the motor</td>
+</tr>
+<tr>
+<td>91.8–100.4</td>
+<td>Fit A_divider with eight B nuts facing rear and eight A nuts in front. B ties are offset 22.5° from A. Close A evenly, check every interface and rotate</td>
+</tr>
+<tr>
+<td>100.4–182.4</td>
+<td>Fit B_ring, engage B planets with the integral sun and centre its tip in the B pilot. B bridge starts at Z100.8. Plate main face Z167.8, carrier rear Z173. Verify the output nuts are still seated</td>
+</tr>
+<tr>
+<td>182.4–203</td>
+<td>Install B_cup and first 61810 at Z184, matching inner and outer printed spacers at Z191 and second 61810 at Z196. Check spacer heights together. Reject seal contact or mismatched spacer heights</td>
+</tr>
+<tr>
+<td>203–218</td>
+<td>Fit B_frame with eight M5 frame nuts facing the lid. Fit B_lid at Z208.2. Check both keys are within their shallow end pockets. Install eight M5 × 120 from the front to the divider. Head seats at Z212.2. Check that the heads finish below the front surface</td>
+</tr>
+<tr>
+<td>203–244.5</td>
+<td>Seat N_sleeve against the front inner race. Fit the stationary bracket before the output flange where required. Put four M6 nuts in the rear flange seats. Engage the pilot and four dogs at Z228. Insert four M5 × 70 screws into the B plate nuts. Tighten gradually and stop if bearing drag or runout increases</td>
+</tr>
+</tbody>
+</table>
+<p>Measure the actual axial stack before selecting external fasteners. The Ø95 stationary M5 frame pattern needs about 14 mm projection into the lid to engage the nuts and leave the tips clear of the cup. The rotating M6 arm pattern needs about 11.5 mm projection into the flange. The 10 mm nominal space between lid and flange must include movement, runout and clearances. A bracket must keep clear of the rotating parts. Side loads, overturning moment and any external support must be evaluated for the real joint.</p>
+<h2>5. Guarded bench qualification</h2>
+<p>Keep the arm off. Provide enclosure, independent support, a restrained torque fixture, remote stop and safe isolation of electrical and stored energy. Mark hub, screws, keyed seams and races for slip. Provide independent fall protection before contemplating a gravity-loaded joint. <a href="https://www.mayr.com/en/lp/robotics-and-automation">Robot holding brake context</a>.</p>
+<ul>
+<li>With power isolated, turn through 40 input turns both ways. Check one output turn in the same direction, no tight spots, free pilot motion and correct axial restraint. Record backlash under equal reversal torque.</li>
+<li>Run slowly without load behind the guard. Measure actual input and output motion, current, drag and temperature. Check for missed steps, progressive heat, migration, vibration and debris.</li>
+<li>Use an independently rated torque stand. Start at low resistance and inspect after each step. Measure mechanical power at both ends. Check contact markings across several planets in each direction. Examine the carrier shoulders, pilot fits, socket wear, tooth roots and printed interfaces. A marking pattern cannot prove equal load sharing.</li>
+<li>Stop on slip, creep, wear debris, increasing play, heating, cracking or binding. Set acceptance limits from the real application before increasing load. The 14.5 and 22 N·m scenarios are calculations only. No proof or endurance test at those torques is authorized by the CAD analysis. A full load test requires independent review and rated protection.</li>
+</ul></article><article id="BUY"><div class="badge">WORKSHOP GUIDE &nbsp; / &nbsp; BENCH PROTOTYPE</div><h1>Materials and buying guide</h1>
+<p><strong>Buy finished stock only.</strong> <a href="stock.csv">Stock quantities</a> cover the standard M4 hub configuration. Never grind a pin, drill a hub, shorten a bolt, machine a shoulder or cut a keyway for R5. Reject incompatible parts or revise the printed interface and repeat the tests.</p>
+<h3>Filament</h3>
+<p>The proposed first trial uses <strong>Polymaker Fiberon PA612-CF15</strong> for all bespoke parts. Its lower moisture sensitivity than PA6-based nylon, available directional coupon data and stiffness make it a reasonable starting point. Long-term sliding wear against another carbon-filled gear remains unproven. Inspect for dust and rising drag. A lubricant needs compatibility with the actual resin, bearings and seals.</p>
+<p><a href="https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-PA612-CF15_V1.1_EN.pdf">Material data sheet</a> · <a href="https://www.desertcart.com.eg/products/659876418-polymaker-fiberon-pa612-cf15-carbon-fiber-nylon-filament-1-75mm">Egypt-facing filament listing</a> · <a href="https://3dexpresscairo.com/product-category/filament/engineering-filament/">Cairo engineering filament supplier</a></p>
+<p>The CAD plastic estimate is 1.74 kg at 1.03 g/cm³ before trials and rejects. Budget by actual slicer usage. A 2 kg purchase leaves little allowance for the large gauges and setup waste. Requalify the geometry if substituting another material.</p>
+<h3>Procurement checks in Egypt</h3>
+<p>Stock changes. The links establish commercial sizes or suppliers to ask. The complete list has not been confirmed on shelves in Egypt. The two pin references below are international catalogue items.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align: right;">Qty</th>
+<th>What to ask for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://electrolik-eg.com/product/ball-bearings-608/">608</a> or <a href="https://nabda-eg.com/shop/motors-mechanics-belts-pulleys-bearings-137/ball-bearing-608-4022">Nabda</a></td>
+<td style="text-align: right;">16</td>
+<td>8 × 22 × 7. Two per planet plus two sun pilots. Check inner race faces against raised printed lands</td>
+</tr>
+<tr>
+<td><a href="https://eg.rsdelivers.com/product/skf/61907/skf-61907-1-row-ball-bearing-35-mm-id-55-mm-od/2077047">61907 / 6907</a></td>
+<td style="text-align: right;">1</td>
+<td>35 × 55 × 10. Stage A support</td>
+</tr>
+<tr>
+<td><a href="https://eg.rsdelivers.com/product/skf/61810-2rs1/skf-61810-2rs1-1-row-ball-bearing-50-mm-id-65-mm-od/2076972">61810 / 6810</a></td>
+<td style="text-align: right;">2</td>
+<td>50 × 65 × 7. Matched output pair. Check seal clearances</td>
+</tr>
+<tr>
+<td><a href="https://www.trfastenings.com/Products/Catalogue/pins-and-keys/Pins/Parallel-Dowel/ISO2338-h8-Tolerance/TR00034052-000">TR 8 × 40</a></td>
+<td style="text-align: right;">3</td>
+<td>ISO 2338 steel parallel pins, h8 enquiry, stage A</td>
+</tr>
+<tr>
+<td><a href="https://www.trfastenings.com/products/Catalogue/Pins-and-keys/Pins/Parallel-Dowel/ISO2338-h8-Tolerance/TR00034060-000">TR 8 × 70</a></td>
+<td style="text-align: right;">4</td>
+<td>Same family, stage B. <a href="https://eg.enrgtechglobal.com/category/mechanical-fluid-power-tools/fasteners-fixings/pins-keys-retaining-clips/dowel-pins?view-type=grid">Local enquiry</a></td>
+</tr>
+<tr>
+<td><a href="https://probots.co.in/8mm-rigid-metal-flange-coupler.html">Commercial flange example</a></td>
+<td style="text-align: right;">1</td>
+<td>Ø8 bore, Ø16 × 10 boss, Ø32 × 3 flange, four Ø4 plain holes on Ø24, flush set screws. Overseas reference. Test actual hole fit</td>
+</tr>
+<tr>
+<td><a href="https://egyptbolt.com/products.html?category=bolts">Fastener supplier</a></td>
+<td style="text-align: right;">Per CSV</td>
+<td>Metric socket cap DIN 912 and DIN 934 nuts. Check the actual under-head length, nut height and head diameter against recesses</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Measure before accepting.</strong> Require straight, smooth pins with short chamfers and a controlled slip fit through both real 608 inner races. Nominal h8 alone cannot guarantee that fit. Reject interference and rocking. Target overall length within 0.15 mm of nominal, with both ends engaged, and obtain a strength specification. The nominal 0.40 mm total end float can disappear with print shrinkage.</p>
+<p><strong>Two input options.</strong> Use the M4 route only if the actual four through holes freely pass the four M4 screws. The referenced supplier describes M3 hardware for its nominal Ø4 holes. For that case, replace A_sun with selection/A_sun_M3.stl, replace four M4 × 10 screws and four M4 nuts with four M3 × 10 and four M3 nuts. Seven M4 cage nuts remain. Use the alignment jig in either case. The alternative has more clearance around the screws and depends on clamp friction. Any slip requires a stop. The main STEP, viewer and mass list show the M4 configuration.</p>
+<p>Motor, arm and frame screws depend on external thickness. Use standard lengths and, where suitable, washers outside the reducer. Do not add washers within the dimensioned stack. Gauges, supports, guards and test equipment are separate.</p></article><article id="ENGINEERING"><div class="badge">WORKSHOP GUIDE &nbsp; / &nbsp; BENCH PROTOTYPE</div><h1>Print40 R5 engineering review</h1>
+<p><strong>Build decision.</strong> Use the calibration parts first. This design targets a guarded test stand. Moving it to the elbow would require a new shoulder torque budget. Its estimated 2.75 kg excludes the motor, joint support, brake and external bracket. If that mass is additional and moves 275 mm from the shoulder axis, it adds roughly 7.41 N·m when horizontal.</p>
+<h2>Design tradeoffs</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;"><a href="https://github.com/paula785/pitch40-cycloidal-gearbox/tree/ac519b99e58c994bdf7e287c5d3e9fdfe17008a0/Print40-R4">R4</a></th>
+<th style="text-align: right;">R5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Housing OD · motor face to output</td>
+<td style="text-align: right;">120 × 206 mm</td>
+<td style="text-align: right;">120 × 244.5 mm</td>
+</tr>
+<tr>
+<td>Overall length including rear heads</td>
+<td style="text-align: right;">209.6 mm</td>
+<td style="text-align: right;">249.5 mm</td>
+</tr>
+<tr>
+<td>Estimated mass, same filament</td>
+<td style="text-align: right;">2.31 kg</td>
+<td style="text-align: right;">2.75 kg</td>
+</tr>
+<tr>
+<td>Printed pieces / distinct files</td>
+<td style="text-align: right;">67 / 25</td>
+<td style="text-align: right;">29 / 23</td>
+</tr>
+<tr>
+<td>Loose planet shims / locating buttons</td>
+<td style="text-align: right;">14 / 28</td>
+<td style="text-align: right;">0 / 0</td>
+</tr>
+<tr>
+<td>Standard tip width before rounding, minimum</td>
+<td style="text-align: right;">0.832 mm</td>
+<td style="text-align: right;">1.249 mm</td>
+</tr>
+<tr>
+<td>Downward-facing roofs above the bed</td>
+<td style="text-align: right;">16 files</td>
+<td style="text-align: right;">9 files</td>
+</tr>
+<tr>
+<td>Bearings</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">19</td>
+</tr>
+<tr>
+<td>Nominal external contact ratio A / B</td>
+<td style="text-align: right;">1.286 / 1.256</td>
+<td style="text-align: right;">1.098 / 1.146</td>
+</tr>
+<tr>
+<td>Mesh plus free drive movement at 550 mm, standard</td>
+<td style="text-align: right;">4.79 mm</td>
+<td style="text-align: right;">4.31 mm</td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://github.com/moaaz9222/nema23-40to1-cycloidal-gearbox/tree/898847565f2434a434f61b9c6e5493427242e429">Moaaz V2.1</a> lists 260 mm and about 3.35 kg. Its purchased-first-stage hybrid is shorter than R5. No physical performance comparison is available. R5 prioritizes print features, pilot support and face width over R4 compactness. The two 205 mm keys require a sufficiently long bed. The additional pilot bearings also increase sensitivity to eccentricity.</p>
+<h2>Tooth geometry and reversal</h2>
+<ul>
+<li>A has a 9-tooth sun, three 27-tooth planets and a 63-tooth fixed ring, module 1.51, pressure angle 22.5°, 28 mm face. B has a 12-tooth sun, four 18-tooth planets and a 48-tooth ring, module 2, pressure angle 25°, 58 mm face. Each planet runs on two 608s. Ratios follow 1 + ring/sun. One positive output turn takes 40 positive input turns.</li>
+<li>A uses a deliberate transfer of pitch tooth thickness to the sun, corresponding planet thinning and matching internal space correction. The sun tip and planet tip radii differ from a full-depth rack. These profiles are directly printed. Do not substitute generic hob profiles or mix earlier gears. A has little contact-ratio margin over one. Any tip loss from slicing, roughness or wear matters.</li>
+<li><a href="inspection/static.txt">Static check</a> uses nominal solids at home. <a href="inspection/envelopes.txt">Swept clearance</a> bounds relative motion of extruded sections using centre distances and radial envelopes and treats posts separately. <a href="inspection/checks.txt">STL checks</a> include all home planet positions and 241 angular positions over a repeating engagement per stage. The nominal centred flank gap is at least 0.057 mm for standard gears. Gaps close under torque.</li>
+<li><a href="inspection/takeup.csv">First contact</a> uses angular bisection at 121 positions per mesh and both directions on the sampled analytical profiles. Nominal pitch motion to touch is about 0.062–0.072 mm per side. This test adds a check for local gaps at tooth handoff. It does not calculate contact forces, elastic transmission error or loaded efficiency.</li>
+<li>Estimated mesh reversal at 550 mm is 550 × j × [1/(27.18 × 5) + 1/30]. The free-drive contribution if clamp friction is overcome is approximately 550 × total slot clearance / 23.5. The standard 0.13 mm mesh and 0.06 mm slots give 2.91 + 1.40 = 4.31 mm. The 0.09 and 0.04 combination gives about 2.95 mm, only if fit trials permit it. Neither number includes hub movement, pilot translation, bearing play, wear, load deflection or motor error.</li>
+<li>At 22 N·m, assuming two of four output dogs carry torque at 18 mm mean radius, nominal average contact pressure is about 9.4 MPa across a 10 × 6.5 mm area. Actual edge stress may be far higher. Check witness marks on the hub, bolts and flange. The clamp screws have limited nominal thread overrun. Refer to <a href="inspection/stack.txt">stack measurements</a> and measure actual threaded engagement including chamfers.</li>
+</ul>
+<h2>Supported sun calculation</h2>
+<p>Each sun ends in a 7.94 mm printed journal inside an 8 mm bearing. Its outer race seats in a 22.07 bore split between the thrust plate and carrier. A 0.1 mm nominal axial shoulder gap avoids deliberate preload. The inner shoulder can transfer axial thrust toward the motor. Verify actual motor thrust limits, pilot end play and coaxiality. The printed circlip groove is eliminated. The separate output support must carry external thrust and bending until a specific joint is qualified.</p>
+<p><a href="source/support.py">Support calculation</a> integrates an Euler–Bernoulli beam with variable section from horizontal STL polygons. It fixes the gear base, uses the gear, shoulder and journal sections and treats the tip bearing as a radial support with specified initial freedom. A and B resultant forces act 23 and 38.2 mm from the gear base. Pilot centres are 41.6 and 71.8 mm away. A net load comes from the vector sum of planet forces. At equal opposed loads it cancels, but torsion and tooth loading remain. The 0.065 mm nominal radial travel combines the two CAD radial clearances. Bearing internal play, creep, plate flexure, misalignment and local layer failure are omitted.</p>
+<table>
+<thead>
+<tr>
+<th>One active planet, dry Z modulus, movement at load centre</th>
+<th style="text-align: right;">Without pilot on same R5 section</th>
+<th style="text-align: right;">With pilot and 0.065 mm initial travel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A, 14.5 N·m</td>
+<td style="text-align: right;">0.067 mm</td>
+<td style="text-align: right;">0.036 mm</td>
+</tr>
+<tr>
+<td>A, 22 N·m</td>
+<td style="text-align: right;">0.102 mm</td>
+<td style="text-align: right;">0.042 mm</td>
+</tr>
+<tr>
+<td>B, 14.5 N·m</td>
+<td style="text-align: right;">0.129 mm</td>
+<td style="text-align: right;">0.048 mm</td>
+</tr>
+<tr>
+<td>B, 22 N·m</td>
+<td style="text-align: right;">0.196 mm</td>
+<td style="text-align: right;">0.062 mm</td>
+</tr>
+</tbody>
+</table>
+<p>See <a href="inspection/sun_support.csv">pilot sensitivity</a> for 0, 0.065 and 0.15 mm freedom and wet versus dry stiffness. With two equally loaded adjacent B planets at 14.5 N·m the estimate is 0.041 mm. The simple support is rigid after it makes contact. This is optimistic about actual bearing support stiffness. A tight, skewed pilot may instead increase drag. Stop for any noticeable periodic binding.</p>
+<h2>Contact, bending and fatigue</h2>
+<p><a href="inspection/loads.csv">Load cases</a> use the sun input torque divided by pitch radius and active planets. For the normal force divide the resulting tangential force by cosine of pressure angle. Pitch pressure is the square root of force × equivalent modulus divided by π × effective width × reduced curvature radius. Equivalent modulus for matching polymers is E / [2(1−ν²)] with ν assumed 0.38. The <a href="https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-PA612-CF15_V1.1_EN.pdf">filament data sheet</a> supplies XY and Z coupon moduli. It supplies no gear endurance or allowable Hertz stress.</p>
+<table>
+<thead>
+<tr>
+<th>Dry XY screen at 70% effective width</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14.5 N·m, two active</td>
+<td style="text-align: right;">31.61 MPa</td>
+<td style="text-align: right;">34.83 MPa</td>
+</tr>
+<tr>
+<td>22 N·m, two active</td>
+<td style="text-align: right;">38.93 MPa</td>
+<td style="text-align: right;">42.90 MPa</td>
+</tr>
+<tr>
+<td>22 N·m, one active</td>
+<td style="text-align: right;">55.06 MPa</td>
+<td style="text-align: right;">60.67 MPa</td>
+</tr>
+</tbody>
+</table>
+<p>R4 gave 48.73 and 46.87 MPa in the two-planet 22 N·m case. The historical 45 MPa line is a comparison assumption only. A single loaded planet remains concerning. So do fibre abrasion, printed-seat relaxation, layer strength, fatigue and local tooth error. The simple tooth cantilever check uses one loaded tip, a root chord and full height. It omits stress concentration, simultaneous pairs, cyclic reversal and the internal ring root.</p>
+<p>The central point-load case in loads.csv is deliberately conservative for pin bending. <a href="inspection/axles.csv">Axle calculations</a> also put equal reactions at the two bearing centres, 7 mm from the effective end supports. B at 22 N·m with two planets gives 154 MPa and 0.068 mm for the central load or 33 MPa and 0.022 mm for the split reactions. The latter assumes equal bearing reactions and pinned supports in rigid plates. Neither covers a loosened plastic seat. Specify actual pin material and measure bearing marks.</p>
+<h2>Arm and drive</h2>
+<p>For a uniform 5 kg, 550 mm arm with no payload, horizontal gravity torque is 5 × 9.81 × 0.275 = 13.49 N·m. The 14.5 N·m scenario leaves only 1.01 N·m above that. A uniform rod has about 0.504 kg·m² inertia, so 2 rad/s² already uses that difference. R5 has no established rated torque.</p>
+<p>At 3–5 rpm the motor needs 120–200 rpm. Using an assumed 85% per stage, 14.5 and 22 N·m require 0.502 and 0.761 N·m before acceleration, or 0.627 and 0.952 with a 25% allowance. At 60% overall the latter becomes 1.146. The allowance is arbitrary. <a href="inspection/motor.csv">Motor sensitivity</a> and <a href="https://www.orientalmotor.com/stepper-motors/technology/speed-torque-curves-for-stepping-motors.html">speed–torque guidance</a> explain why a 1.26 N·m holding figure is insufficient. Verify the real motor and DM542 at 24 V and intended current. Do not infer torque from the NEMA frame size.</p>
+<h2>Print verification</h2>
+<p>I sliced each of the 23 standard STLs independently using <a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8">PrusaSlicer 2.9.8</a>, Arachne widths, a 0.6 mm nozzle, 0.62 nominal extrusion width, 100% infill and no support generator. See <a href="inspection/slicer.csv">standard slices</a> and <a href="inspection/fine.csv">fine slices</a>. The CSV path counts represent extrusion moves by role. A setting of zero support is a test condition. It does not demonstrate that real overhangs are printable.</p>
+<p>All six gear profiles had external perimeter samples near all expected tips in the selected layer of each part. The test assigns external path vertices to each tooth sector, corrects for the STL bounding box and assumes half the nominal bead width. A sample is counted within a 0.20 mm radial shortfall. The estimate cannot distinguish actual bead width, two perimeter tracks, filled roots, backlash, cooling or dimensional errors. The 1.249 mm minimum applies to nominal standard tips before rounding. A loose A planet is thinner at about 1.196 mm. Inspect the exact sliced variant.</p>
+<p>The 0.20 mm trial rounded a few nominal heights by 0.10 mm. Use the second schedule of 0.20 mm first layer and 0.10 mm thereafter for A_sun, A_carrier, A_divider, B_carrier and N_flange if the printer and material can reproduce it. The second pass restored nominal total heights for these parts. Measure critical features again after printing. Across the supplied orientations, nine distinct parts have horizontal downward faces. Check the <a href="inspection/roofs.csv">roof audit</a>, especially under the nut seats, bearing retention lips and key pockets. The new flat A_sun has no such roof. A physical print and wear test are still required.</p></article><article id="REBUILD"><div class="badge">WORKSHOP GUIDE &nbsp; / &nbsp; BENCH PROTOTYPE</div><h1>Reproduce R5</h1>
+<p>In a fresh working directory with the source folder copied inside, run these commands in sequence. The build writes to the parent of source. Use a separate new directory to avoid mixing generated files with a previous run. Tested on Windows with Python 3.10 and the included pinned packages.</p>
+<pre><code class="language-text">python -m pip install -r source/requirements.txt
+python source/build.py --mesh
+python source/build.py --step
+python source/fit.py
+python source/selection.py
+python source/selection.py --step
+python source/input_m3.py
+python source/input_m3.py --step
+python source/loads.py
+python source/stack.py
+python source/support.py
+python source/contact.py
+python source/sweep.py
+python source/check.py
+python source/viewer.py
+</code></pre>
+<p>Optional slicer audit with the full path to the PrusaSlicer 2.9.8 console executable on Windows</p>
+<pre><code class="language-text">python source/slice_audit.py &quot;path-to-console.exe&quot;
+python source/slice_audit.py &quot;path-to-console.exe&quot; --fine
+</code></pre>
+<p>The slicer audit creates temporary virtual toolpaths and keeps only summaries. Its geometry settings are incomplete for actual hardware. No print-ready machine instructions are supplied. Use a profile for the actual printer and filament.</p>
+<p>All source dimensions use mm and radians. Reduction, pressure angle, indexing, tooth thickness, bearing shoulders, post lengths and hardware are interdependent. The STEP files use sampled profiles represented by linear splines. The assembly is a compound. See placement.csv for names and transforms. The two thin plates, key and flange STL files are already reoriented for printing. The internal _mesh cache uses assembly orientations and can be regenerated. The guide, screenshots, purchasing notes, test record and archive manifests are release materials outside the CAD generator.</p>
+<p>The main checks cover the standard assembly. The selectable planets have separate profile checks. The M3 check substitutes the input at home. The viewer animates ideal motion and represents each bearing by its overall envelope. It omits all race motion, contact loading, motor, frame and arm. Rigid and radial sweeps ignore elastic motion, fit variation and screw threads. Carrier taper clearance is checked at the inter-slice section level. Never infer a safe working load from a valid solid.</p></article><article id="lists"><h1>Standard assembly</h1><h2>Print quantities</h2><table><tr><th>STL file</th><th>Copies</th><th>Notes</th></tr><tr><td>M_mount.stl</td><td>1</td><td>47.14 square. Nut seats up.</td></tr><tr><td>A_sun.stl</td><td>1</td><td>Flat hub seat down, 8 mm journal up. Use centring jig.</td></tr><tr><td>M_shroud.stl</td><td>1</td><td>Slide on after motor hub alignment.</td></tr><tr><td>H_key.stl</td><td>2</td><td>5 square alignment bar. Print flat. Check straightness.</td></tr><tr><td>A_ring.stl</td><td>1</td><td>63 internal teeth. Align to clocking sheet.</td></tr><tr><td>A_bridge.stl</td><td>1</td><td>Posts and raised inner-race pads up. Check nut pocket bridges.</td></tr><tr><td>A_planet.stl</td><td>3</td><td>27 teeth. Two flush 608 bearings.</td></tr><tr><td>A_plate.stl</td><td>1</td><td>Print pads up. Install pads toward planets. Align bearing seat with carrier.</td></tr><tr><td>A_carrier.stl</td><td>1</td><td>Journal up. Front pilot bearing seats 1.90 into rear face.</td></tr><tr><td>A_cup.stl</td><td>1</td><td>Bearing seat up.</td></tr><tr><td>B_ring.stl</td><td>1</td><td>48 internal teeth. Align to clocking sheet.</td></tr><tr><td>B_bridge.stl</td><td>1</td><td>Posts and raised inner-race pads up. Check nut pocket bridges.</td></tr><tr><td>B_planet.stl</td><td>4</td><td>18 teeth. Two flush 608 bearings.</td></tr><tr><td>B_plate.stl</td><td>1</td><td>Print pads up. Install pads toward planets. Align bearing seat with carrier.</td></tr><tr><td>B_carrier.stl</td><td>1</td><td>Journal up. Front pilot bearing seats 1.90 into rear face.</td></tr><tr><td>B_cup.stl</td><td>1</td><td>Bearing seat up.</td></tr><tr><td>A_divider.stl</td><td>1</td><td>Eight B nuts behind. Eight A nuts in front.</td></tr><tr><td>B_race_inner.stl</td><td>1</td><td>Match outer spacer height.</td></tr><tr><td>B_race_outer.stl</td><td>1</td><td>Match inner spacer height.</td></tr><tr><td>N_sleeve.stl</td><td>1</td><td>Inner race only.</td></tr><tr><td>B_frame.stl</td><td>1</td><td>Full-depth M5 hex pockets. Lid retains nuts.</td></tr><tr><td>B_lid.stl</td><td>1</td><td>Counterbores face out.</td></tr><tr><td>N_flange.stl</td><td>1</td><td>84 OD. Print socket up. 4 M6 on 68 PCD.</td></tr></table><h2>Stock hardware</h2><table><tr><th>Order specification</th><th>Quantity</th></tr><tr><td>608 radial ball bearing 8 x 22 x 7</td><td>16</td></tr><tr><td>61810 radial ball bearing 50 x 65 x 7</td><td>2</td></tr><tr><td>61907 radial ball bearing 35 x 55 x 10</td><td>1</td></tr><tr><td>M4 DIN 934 hex nut AF7 height 3.2</td><td>11</td></tr><tr><td>M4 x 10 socket cap DIN 912</td><td>4</td></tr><tr><td>M4 x 45 socket cap DIN 912</td><td>3</td></tr><tr><td>M4 x 75 socket cap DIN 912</td><td>4</td></tr><tr><td>M5 DIN 934 hex nut AF8 height 4</td><td>32</td></tr><tr><td>M5 x 100 socket cap DIN 912</td><td>8</td></tr><tr><td>M5 x 120 socket cap DIN 912</td><td>8</td></tr><tr><td>M5 x 70 socket cap DIN 912</td><td>4</td></tr><tr><td>M6 DIN 934 hex nut AF10 height 5</td><td>4</td></tr><tr><td>Stock 8 mm bore hub OD32 x 13, 16 boss, four plain 4 through on 24 PCD allowing M4 with set screws. Centre in assembly jig.</td><td>1</td></tr><tr><td>Stock parallel pin 8 x 40 steel, smooth full land, slip fit to actual 608</td><td>3</td></tr><tr><td>Stock parallel pin 8 x 70 steel, smooth full land, slip fit to actual 608</td><td>4</td></tr></table></article></html>

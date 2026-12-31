@@ -1,0 +1,1 @@
+test_id,material_lot,condition,planet_A,planet_B,flange_gap_mm,direction,input_rpm,output_rpm,input_Nm,output_Nm,efficiency,minutes,cycles,temp_C,reversal_radius_mm,tip_reversal_mm,active_planets_A,active_planets_B,contact_A_pct,contact_B_pct,shaft_creep,observations,decision

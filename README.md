@@ -1,3 +1,19 @@
+# Print40 R5 | 40:1 NEMA 23 planetary gearbox
+
+**[Download R5](downloads/Print40-R5.zip)** | [Calibration kit](downloads/Print40-R5-fit-kit.zip) | [Browse R5](Print40-R5/) | [Assembly STEP](Print40-R5/assembly/Print40-R5.step)
+
+R5 supports both sun gears with pilot bearings, widens the teeth and replaces the loose planet shims with printed bearing pads. It uses 29 printed pieces and standard hardware. The housing is 120 mm in diameter and measures 244.5 mm from motor face to output face. Estimated mass is 2.75 kg without the motor.
+
+![Print40 R5 cutaway showing the two planetary stages](Print40-R5/cutaway.png)
+
+**Bench prototype only.** The CAD and slicer checks passed. Load capacity, endurance and positioning accuracy still need physical testing. Check the [mounting and assembly instructions](Print40-R5/BUILD.md) and [hardware availability](Print40-R5/BUY.md) before printing.
+
+Extract the full package and open **Print40-R5/START_HERE.html** for the workshop guide or **Print40-R5/Viewer.html** for the interactive assembly.
+
+[Print quantities](Print40-R5/prints.csv) | [Stock hardware](Print40-R5/stock.csv) | [Engineering review](Print40-R5/ENGINEERING.md) | [Validation results](Print40-R5/inspection/) | [Source](Print40-R5/source/)
+
+---
+
 # Print40 R4 | 40:1 printable NEMA 23 gearbox
 
 **[Download R4](downloads/Print40-R4.zip)** | [Print the fit kit first](downloads/Print40-R4-fit-kit.zip) | [Browse the design](Print40-R4/) | [Assembly STEP](Print40-R4/assembly/Print40-R4.step)
