@@ -1,0 +1,21 @@
+STL file,Copies,Notes
+M_mount.stl,1,NEMA 23 on 47.14 square. Pilot through. Nut seats up.
+M_drive_disc.stl,1,32.32 pilot pocket down. Lock M3 nuts in top seats. M6 nuts face motor.
+M_shroud.stl,1,Fit after setting hub. Full perimeter guard.
+M_shroud_index.stl,4,Printed 6 x 6 locating button. Stand upright.
+A_sun.stl,1,Sun points up. Four M6 drive screws. Rear annular pilot groove.
+A_register.stl,1,Centre both annular seats. Check slip fit.
+A_ring.stl,1,84 internal teeth. Bolt pattern 1.
+A_ring_index.stl,4,Printed 6 x 6 locating button. Stand upright.
+A_bridge.stl,1,Integral posts up. Trap M8 axle heads and M5 nuts flat.
+A_planet.stl,3,36 teeth. 608 flush on each side.
+A_thrust_1.stl,3,Printed thrust ring. Must clear rotating shields.
+A_thrust_2.stl,3,Printed thrust ring. Must clear rotating shields.
+A_carrier.stl,1,AF33.8 hex journal up. Capture M5 nuts from gear side.
+A_cup.stl,1,6008 cup open up. Rear lip retains outer ring.
+A_cup_index.stl,4,Printed 6 x 6 locating button. Stand upright.
+A_lid.stl,1,Outer race keeper. A nuts toward output. B or frame nuts toward motor.
+A_lid_index.stl,4,Printed 6 x 6 locating button. Stand upright.
+A_nose.stl,1,Inner race spacer. Verify end play.
+A_flange.stl,1,Arm or link flange. Arm face down on bed. Hex socket faces up.
+A_tie_pad.stl,8,Printed head spacer. Under motor-side screws.

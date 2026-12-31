@@ -1,0 +1,5 @@
+A sun 20, planet 30, fixed ring 80, counts 4, module 1.56, face 27.6 mm, stage 5:1
+Per motor revolution: sun 1, carrier 0.2, planet spin -0.333333.
+Nominal external pitch contact ratio 1.286, ignores fillets and tolerances.
+Mesh lash only, 550 mm radius: 2.54 mm. Excludes load deflection and all interfaces.
+5 input turns = one output turn. Geometric check only.

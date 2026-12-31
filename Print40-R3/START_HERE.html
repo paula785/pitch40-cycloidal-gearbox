@@ -1,0 +1,225 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Print40 R3 • Workshop</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#183448;background:#f2f6f6;font:16px/1.55 system-ui}header{background:#10354a;color:white;padding:38px 6% 44px}main,header>div{max-width:1120px;margin:auto}header p{max-width:700px;margin:10px 0;color:#d3e8eb}h1,h2{line-height:1.16;letter-spacing:-.035em}header h1{font-size:clamp(34px,6vw,62px);margin:12px 0}header span,article span{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#77dacf}article span{color:#14726c}main{padding:24px 20px 80px}a{color:#096962;text-decoration-thickness:1px;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:10px 25px;margin-top:22px}nav a{color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:20px}article{overflow:hidden;background:white;border-radius:14px;border:1px solid #dce7e8}article img{display:block;width:100%}article div{padding:16px 22px 21px}article h2{margin:6px 0 12px}article a{font-weight:600;display:inline-block;margin:4px 15px 2px 0;font-size:14px}.open{color:white;background:#106e67;text-decoration:none;padding:9px 12px;border-radius:6px}aside{border-left:4px solid #dd8821;background:#fff6e4;padding:12px 17px;margin:0 0 22px}details{margin-top:16px;background:white;padding:18px 24px;border-radius:12px;overflow:auto}summary{font-size:20px;font-weight:700;cursor:pointer}details>h1{display:none}details h2{margin-top:32px}td,th{padding:9px;border-bottom:1px solid #dae2e5;text-align:left}table{font-size:14px;border-collapse:collapse}li{margin-bottom:10px}code{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}main{padding:14px}details{padding:14px}}</style>
+<header><div><span>PRINT40 &nbsp; / &nbsp; R3 &nbsp; · &nbsp; NEMA 23</span><h1>Two routes to 40:1</h1><p>Core40 integrates the gears in one drive. Duo40 connects the 5:1 output flange directly to the 8:1 input. One motor powers either assembly.</p>
+<nav><a href="#build">Assembly</a><a href="#stock">Egypt sourcing</a><a href="#limits">Test limits</a><a href="#alt">D shaft option</a></nav></div></header><main><aside><b>Bench prototypes only.</b> Print the fit gauges first. The estimated solid builds weigh 5.08 kg and 6.60 kg before motor and bracket. Neither is qualified for lifting.</aside><section><article><img src="Core40/cutaway.png" alt="Core40 cutaway"><div><span>Integrated 40:1</span><h2>Core40</h2><a class="open" href="Core40/Viewer.html">Explore 3D ↗</a><a href="Core40/assembly/Core40.step">STEP</a><a href="Core40/prints.csv">Prints</a><a href="Core40/stock.csv">Hardware</a><a href="Core40/fit/">Fit</a></div></article><article><img src="Duo40/cutaway.png" alt="Duo40 cutaway"><div><span>Connected 40:1</span><h2>Duo40</h2><a class="open" href="Duo40/Viewer.html">Explore 3D ↗</a><a href="Duo40/assembly/Duo40.step">STEP</a><a href="Duo40/prints.csv">Prints</a><a href="Duo40/stock.csv">Hardware</a><a href="Duo40/fit/">Fit</a></div></article><article><img src="Unit5/cutaway.png" alt="Unit5 cutaway"><div><span>Standalone 5:1</span><h2>Unit5</h2><a class="open" href="Unit5/Viewer.html">Explore 3D ↗</a><a href="Unit5/assembly/Unit5.step">STEP</a><a href="Unit5/prints.csv">Prints</a><a href="Unit5/stock.csv">Hardware</a><a href="Unit5/fit/">Fit</a></div></article><article><img src="Unit8/cutaway.png" alt="Unit8 cutaway"><div><span>Standalone 8:1</span><h2>Unit8</h2><a class="open" href="Unit8/Viewer.html">Explore 3D ↗</a><a href="Unit8/assembly/Unit8.step">STEP</a><a href="Unit8/prints.csv">Prints</a><a href="Unit8/stock.csv">Hardware</a><a href="Unit8/fit/">Fit</a></div></article></section><details id="build"><summary>Assembly</summary><h1>Print40 R3 • Assembly guide</h1>
+<p>All dimensions are in millimetres. View the reducer from the output side, looking toward the motor. Z increases from the motor to the load. A is the first stage in each folder. B is the second. Parts without a stage letter serve the assembly. Use the print list for the <strong>specific build</strong>. A part with the same name in another build may have different dimensions.</p>
+<h2>Decide what to print</h2>
+<table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>Input and transfer</th>
+<th>Final stage</th>
+<th style="text-align: right;">Mounting face to output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core40</td>
+<td>NEMA 23 → 8:1 carrier with integral next sun</td>
+<td>5:1</td>
+<td style="text-align: right;">270 mm</td>
+</tr>
+<tr>
+<td>Duo40</td>
+<td>NEMA 23 → 5:1 → four M6 drive screws → 8:1</td>
+<td>8:1</td>
+<td style="text-align: right;">351 mm</td>
+</tr>
+<tr>
+<td>Unit5</td>
+<td>NEMA 23 → 5:1</td>
+<td>5:1</td>
+<td style="text-align: right;">185.5 mm</td>
+</tr>
+<tr>
+<td>Unit8</td>
+<td>NEMA 23 → 8:1</td>
+<td>8:1</td>
+<td style="text-align: right;">195.5 mm</td>
+</tr>
+</tbody>
+</table>
+<p>An additional 11, 16, 16 or 26 mm respectively projects behind the motor face at the outer tie screws. All cases are 158 mm diameter. The load connection is a rotating 84 mm flange with four M6 nuts on a 68 mm bolt circle. Its face is 34 mm ahead of the fixed cover. There is an 11 mm axial gap behind the flange. The 8 mm dimension applies to motor input only. Check all dimensions on the actual robot. Allow for the motor, cabling, guards and support. Keep both ends supported on a rigid test frame.</p>
+<h2>Verify purchased parts before the long prints</h2>
+<p>Use <a href="#stock">the sourcing guide</a>. Check the actual fastener lengths under the head, thread runout, nut heights, corner clearances and bearing shoulders. Use full-size templates from the chosen folder. For the connected pair order from <strong>Duo40/stock.csv only</strong>. The two standalone lists together include a second motor input that the pair does not use.</p>
+<ol>
+<li>Print 01 and 02 flat at 100%. The motor pilot needs to locate in the 38.3 through hole. Check 47.14 square holes on the motor and 68 bolt circle on the arm. Print 10 for the stationary 144 bolt circle. The stationary holes in Unit5 start 22.5° from +X. In all other builds they start at +X.</li>
+<li>Check 03 with the actual commercial hub. Its Ø32 flange must centre inside the recess. Try 04 with several bolts. The 8 mm bearing should slide firmly onto the smooth shank, without catching on the underhead radius or rocking. Reject a loose fit or thread within a bearing.</li>
+<li>Check 05–07 with both bearing sizes. Confirm square seating, no race distortion, smooth rotation and no creep in the seat. Try the male and female hex gauges 08–09. Their nominal across-flat dimensions are 33.80 and 33.94. Require a close sliding fit. Reject rocking. Match the journal and holder to your measured parts.</li>
+<li>Print one complete thin gear set per stage, with 4 planets for 5:1 and 3 for 8:1. Use the matching SVG at actual size after checking its 100 mm scale. The large ring sample tests the teeth, without the registration holes. The planet and sun slices are for mesh inspection only. Inspect every tooth with the actual nozzle profile. Tune walls and hole compensation separately. Do not scale the gear set.</li>
+<li>Start with the filament maker's drying, conditioning, enclosure and wear-resistant nozzle guidance. A hardened 0.6 mm nozzle is the first trial if the filament permits it. Inspect the narrow sun tips, roots and nut roofs in the slicer. A 0.4 mm nozzle is an option only with compatible fibre length. Try 0.16–0.20 mm layers, six or more contours and solid teeth, bearing seats, columns, sockets and thrust surfaces. Mass estimates assume solid PA6-CF throughout. Keep the supplied STL orientation. Use local removable supports under pocket roofs where your slicer needs them. Keep support off the teeth. Check full-height warp and end squareness after conditioning.</li>
+<li>Review the exact printed load path before applying power. Printed sleeves and buttons, all-thread and fully threaded screws cannot replace the smooth bearing journals. Retain hardware against loosening using measures compatible with the chosen polymer and bearing seals. No general tightening torque is established for these printed seats.</li>
+</ol>
+<h2>Input group</h2>
+<ol>
+<li>Mount M_mount with the nut pockets facing forward. Fit four M5 nuts. Install the motor screws through the motor ears from behind. Choose their length from the real motor flange. Screw tips must stay flush with or behind the front of the 7 mm plate. Check tool access first.</li>
+<li>Place four M6 nuts in the rear pockets of M_drive_disc. Bolt the commercial Ø8 flange hub to its centred rear pocket with four M3 × 12 screws from the motor side and captured M3 nuts from the front. Confirm the heads clear the boss and both set screws. The alternative <a href="#alt">D input</a> replaces this step.</li>
+<li>Set the rotor on the motor so its <strong>front plane is exactly 30 mm from the motor face</strong>. The metal hub runs from Z7 to Z20. Check shaft projection and flat location. A 21 mm shaft reaches into the clearance bore. Align a set screw with the flat. Secure the hub while the shroud is off. Check runout, retention, rear clearance and free rotation by hand.</li>
+<li>Fit A_register in the paired grooves. Use four M6 × 16 screws from the front to secure A_sun to the drive disc. The heads must be recessed and the two flat surfaces in contact. Slip the shroud around the drive and fit its four locating buttons. Each subsequent fixed joint gets four printed buttons between opposing blind pockets. A button is 6 mm long in two 3.2 mm pockets. Temporarily support loose stacks in an alignment fixture.</li>
+</ol>
+<h2>Planet cassette</h2>
+<ol>
+<li>Print with the posts on the bridge pointing up. Fit M5 nuts in its back pockets. Insert the M8 hex axle bolts from behind so their heads seat fully. Their tips point forward. This stack uses steel hex bolts with precision-selected smooth shanks. Verify the shank against the bearing, even if the nominal length is correct.</li>
+<li>Press two 608 bearings flush in each planet, one per face. Apply pressing force only to the race being fitted. Install one printed 1 mm thrust ring each side, contacting the inner races only. Slip the planets onto the axles. The nominal total axial play is 0.4 mm. There must be no pressure on the shields. Check for side rub and print-height mismatch.</li>
+<li>On the output carrier, seat four M5 draw nuts fully in the deep rear pockets <strong>before</strong> closing the cassette. Core40 A has no draw nuts. Bring the carrier onto the axle ends and posts. Secure the posts with M5 cap screws from the front. Tighten evenly against the post stops. Lock the two M8 nuts against each other on each axle while preserving end play. Check the bolt heads lie below the rear surface. Confirm every planet rolls.</li>
+<li>Use the stage clocking drawing in inspection. Position the first planet centre at +X. Match sun and ring tooth phase, keeping the housing button holes aligned. The ring is fixed and the bridge sits toward the motor. Mesh the cassette and ring onto the sun together, turning the free input slightly as needed. Retain the stack by hand or fixture until secured. For Core40 B, the sun already belongs to A. Do not force teeth into engagement.</li>
+<li>Fit the cup behind the cover with the bearing seat opening forward. Slide the 6008 bearings onto the journal and into the cup, using tooling that supports the correct races. Use one in Core40 A, two adjacent in every output stage. Both outer races must seat against the cup and lid shoulders. Check that the inner race stack can be clamped without binding. Reject loose journals or preload from stack errors.</li>
+<li>Fit the correct lid. Load A's eight case nuts from the front. When there is a B stage, load its eight nuts into the back of A's lid before closing. Unit5 has these same eight rear nuts for its frame or a later link. The final lid of Unit8, Core40 or Duo40 takes eight rear frame nuts. Retain inaccessible nuts during assembly.</li>
+<li>Clamp A from behind using eight A_tie screws and their printed pads. The shroud is part of the clamped housing. Core40 uses 130 mm screws and 5 mm pads. Duo40 and Unit5 use 160 and 10. Unit8 uses 180 and 20. Confirm full engagement and no tips above A's lid. For Core40, fit B around the integral sun and clamp from the front with eight 120 mm screws and 1.6 mm pads. Staggered bolt circles share the fixed centre lid. Verify concentricity and absence of drag after each tightening pass.</li>
+</ol>
+<h2>Output and modular link</h2>
+<ol>
+<li>Slide the 20 mm nose spacer against the last inner race. Put four M6 nuts in the back of the 84 mm flange. Align the hex and the four M5 holes on the carrier. Seat the flange against the spacer with the four recessed M5 × 90 draw screws. Check that the hex does not bottom before the flange clamps. Verify no rocking, runout, binding or bolt-tip contact. The driven flange must clear the lid through a full revolution.</li>
+<li><strong>Duo40 only.</strong> Complete stage A through its output flange. Leave the A flange installed. Fit B_register and the wide base of B_sun to that flange with four M6 × 16 screws on the 68 mm circle. Their common contact plane is Z185.5. Place B_join_shell over this joint. The shell is 46 mm long, from Z151.5 to Z197.5, and stays fixed. Install its four buttons, then the B ring buttons. Assemble B as above. The eight M6 × 180 B ties run from the front through the 5.6 mm printed pads, lid, cup, ring and shell into the rear nuts of A's lid. They never enter the rotating flange.</li>
+<li>For the external load, use the four rotating M6 holes only. Aim for 11–11.5 mm screw insertion from the arm face into the printed flange. Check actual nut engagement and rear clearance before rotating. The eight stationary M6 attachment holes are on a 144 mm circle. Their nominal pocket spans 3.45–8.45 mm measured from the front, so check actual thread engagement and limit insertion to the available 9 mm. Support the long housing separately. These holes do not establish a bracket load rating.</li>
+<li><strong>Converting two existing boxes.</strong> Isolate the drives and support all parts. Keep Unit5's input, box, A ties and output. Remove frame hardware from the link points. From Unit8 retain the complete planet cassette, ring, cup, main bearings, output, register, sun and M6 drive screws. Remove its motor group, shroud, first-stage tie pads and lid. Transfer the eight frame nuts to Duo40 B_lid. Set aside the eight extra case nuts. Reuse the 180 mm ties in the opposite direction. The new printed pieces are B_lid, B_join_shell, four B_join_shell_index buttons and eight B_tie_pad spacers. All other Duo40 production STL geometries match the standalone files. Use the <strong>Duo40</strong> placement list and clocking sheet for the conversion.</li>
+<li>Confirm the first stage takes five input turns for one intermediate turn in Duo40, and eight in Core40. A complete 40 motor turns gives one final turn in the input direction. Run the <a href="#limits">guarded test plan</a> before any load.</li>
+</ol>
+<p>The shroud, lids and gear ring are structural parts. They do not fully enclose every pinch point. Add a separate external guard around the drive for testing.</p></details><details id="stock"><summary>Egypt sourcing</summary><h1>Hardware sourcing in Egypt</h1>
+<p>All unique gearbox parts are FDM prints. The standard build uses two bearing sizes, a commercial motor hub and metric hardware. No shaft turning, custom keyed shaft, drilled rod, cut stud, metal shim machining or custom gear cutting is specified. Supplier pages identify purchasing leads. They do not establish current local stock, tolerances, delivery or a complete kit.</p>
+<h2>Order by model</h2>
+<p>Use one list for the chosen build. <a href="Core40/stock.csv">Core40</a> · <a href="Duo40/stock.csv">Duo40 connected</a> · <a href="Unit5/stock.csv">5:1 alone</a> · <a href="Unit8/stock.csv">8:1 alone</a></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Where to ask</th>
+<th>Check before paying</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>608 ball bearing</td>
+<td><a href="https://electrolik-eg.com/product/ball-bearings-608/">Electrolik Egypt</a> · <a href="https://nabda-eg.com/shop/motors-mechanics-belts-pulleys-bearings-137/ball-bearing-608-4022">Nabda</a></td>
+<td>8 × 22 × 7. Use matching low-drag bearings. Check shield clearance to the printed thrust rings.</td>
+</tr>
+<tr>
+<td>6008 ball bearing</td>
+<td><a href="https://eg.rsdelivers.com/product/skf/6008-2rs1/c3/skf-6008-2rs1/c3-1-row-ball-bearing-40-mm-id-68-mm-od/6671156">RS Egypt, 6008 dimensional reference</a></td>
+<td>40 × 68 × 15. Prefer normal clearance for initial trials. The linked C3 variant has increased clearance. Evaluate play and fits before substitution.</td>
+</tr>
+<tr>
+<td>DIN 931 hex bolts, DIN 912 sockets and DIN 934 nuts</td>
+<td><a href="https://egyptbolt.com/products.html?category=bolts">Egypt Bolt catalogue</a> · <a href="https://eg.rsdelivers.com/product/rs-pro/rs-pro-plain-steel-hex-bolt-m8-x-70-mm/1925501">RS Egypt M8 × 70 lead</a></td>
+<td>Request the exact lengths in the CSV. Ask for partially threaded steel M8 hex axles, property class 8.8 or better. Check smooth land, diameter and straightness on each bolt. Catalogue family verified, individual lengths need a quote.</td>
+</tr>
+<tr>
+<td>Motor hub</td>
+<td><a href="https://probots.co.in/8mm-rigid-metal-flange-coupler.html">Commercial reference with dimensions</a></td>
+<td>Ø8 through bore, Ø16 × 10 boss, Ø32 × 3 flange, four Ø4 clearance holes on Ø24 circle, radial grub screws. Compare the sample against gauge 03. This reference is overseas. Exact Egyptian stock unconfirmed.</td>
+</tr>
+<tr>
+<td>PA6-CF</td>
+<td><a href="https://3dexpresscairo.com/product-category/filament/engineering-filament/">3D Express Cairo engineering filaments</a></td>
+<td>Ask for the specific grade and data sheet, nozzle compatibility, drying, conditioning and print temperature. Different grades need separate qualification.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>If the metal input hub is unavailable</strong>, choose the <a href="#alt">printed D input</a> only for the matching 8 mm D shaft. It uses one ordinary M5 cap screw and nut. The metal hub is preferred for repeated reversals. Avoid buying from a title alone. Some Egypt-facing listings marked 8 mm showed a different diameter on the product page.</p>
+<h2>What to confirm at the fastener counter</h2>
+<ul>
+<li>Measure the M8 land from the underside of the head to the first thread runout. Minimum smooth lengths are 24 mm on the 50 mm bolt, 34 on the 60 and 44 on the 70. Check the head AF13 in its trap. A normal commercial bolt can have too much play even when the code matches. Reject bolts that rock. Do not run bearings on threads.</li>
+<li>Check the long M6 cap screws first. Core40 needs 120 and 130 mm, Duo40 needs 160 and 180 mm, Unit5 needs 160 and Unit8 needs 180. Check M5 × 90 as well. Socket heads must fit the recesses. A local shop can quote against the stock list before you spend filament. These exact lengths have not all been verified in Egyptian inventory.</li>
+<li>Add four M5 screws chosen for your motor ears, the matching arm and frame screws, separate support, a suitable brake, mechanical catch and a guard. These external items depend on the real machine and are excluded from model quantities. The motor, supply and driver are also excluded.</li>
+<li>Suggested Arabic search terms include رولمان بلي 608 و 6008, مسمار سداسي نص قلاوظ M8, مسمار ألن رأس أسطواني DIN 912 and صامولة سداسية DIN 934.</li>
+</ul></details><details id="limits"><summary>Engineering and tests</summary><h1>R3 engineering limits and qualification</h1>
+<h2>What the digital checks establish</h2>
+<p>All four models use straight involute gears, 25° pressure angle, reduced addendum 0.88 module and nominal dedendum 1.16 module. Each fixed ring gives the carrier a reduction of 1 + ring teeth / sun teeth. Each mesh uses 0.18 mm total transverse backlash. Phase marks and planet count follow the evenly spaced assembly condition. In each model, see inspection/checks.txt, static.txt, motion.txt and loads.csv. Coordinates are in millimetres, angles in radians and rotation rates in turns per input turn. Modelled steel fasteners omit threads and driver sockets. Bearings are solid annular envelopes. The motor hub includes the clearance holes but omits grub screw detail. Commercial hardware still requires dimensional checks.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Sun / planet / ring</th>
+<th style="text-align: right;">Planets</th>
+<th style="text-align: right;">Module</th>
+<th style="text-align: right;">Pitch radius to axle</th>
+<th style="text-align: right;">Face width</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5:1</td>
+<td>20 / 30 / 80</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1.56</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">27.6</td>
+</tr>
+<tr>
+<td>8:1, Core40 first</td>
+<td>12 / 36 / 84</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.50</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">17.6</td>
+</tr>
+<tr>
+<td>8:1, Duo40 second and Unit8</td>
+<td>12 / 36 / 84</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.50</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">37.6</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The STEP check reopens each CAD part and assembly and checks solid validity. The STL check tests volume, connected bodies, print datum and nominal gear sections. It checks all home planet positions and samples a repeating engagement at 241 positions per stage. Nominal minimum flank gaps are about 0.079 mm. Thermal growth, layer seams and XY errors can consume this clearance.</li>
+<li>The home collision check tests overlapping bounding boxes by solid intersections on faceted geometry, using a threshold of 0.0001 mm³. The motion screen checks velocity relationships and repeating mesh sections. These tests do not simulate every contact under load. Printed distortion, preload, vibration and access for actual tools need bench inspection.</li>
+<li>For Duo40 the conversion check also compares common production STLs byte for byte, verifies the four rotating bolt axes, eight stationary axes and mating planes, and checks that the 5:1 carrier and 8:1 sun have the same angular speed. The 8:1 housing must stay fixed. Expect one forward output turn for 40 forward motor turns.</li>
+<li>Reversal at 550 mm due to mesh backlash alone is estimated as 550 × the sum of each mesh backlash divided by carrier radius and downstream reduction. Core40 gives 3.09 mm and Duo40 3.07 mm. These values exclude input slip, hex clearance, screw compliance and bearing movement. A 0.02 mm difference has no practical significance at this stage.</li>
+</ul>
+<h2>Motor and load assumptions</h2>
+<p>For an entire 5 kg uniform arm with a horizontal centre of mass 275 mm from the joint, static torque is 13.49 N·m. A forearm, vertical axis or different balance point requires a separate model. Do not count the complete gearbox as part of a 5 kg moving arm without weighing everything. The connected prototype alone may exceed that mass. Neither prototype is cleared for a moving elbow.</p>
+<p>The original 14.5 N·m running and 22 N·m design checks are comparison cases. With an assumed 85% efficiency per stage (72.25% overall), they require about 0.50 and 0.76 N·m at 120–200 rpm for 3–5 rpm output. Efficiency is unmeasured. At 60% total efficiency the 22 N·m case needs 0.92 N·m before acceleration. Obtain a speed–torque curve for the actual 24 V motor, driver and current setting. A holding torque value cannot establish running margin. For standalone tests the same load cases demand much higher input torques. At 14.5 N·m output, 5:1 needs 3.41 N·m and 8:1 needs 2.13 N·m at 85% efficiency. A 1.26 N·m holding-torque motor cannot provide these on its own.</p>
+<h2>Where the design is sensitive</h2>
+<p>Using a nominal PA6-CF modulus of 4.5 GPa and Poisson ratio of 0.38, the pitch-point line contact model uses one loaded tooth pair per planet and the driving sun tangential force. Modelled stress is proportional to the square root of force divided by effective width and curvature radius. The output table screens the sun/planet interface. The estimate for axle bending uses a simply supported 8 mm section and twice the normal force at the centre. The formulas and all scenarios are in source/loads.py.</p>
+<table>
+<thead>
+<tr>
+<th>Final stage, 70% effective width</th>
+<th style="text-align: right;">Core40 MPa</th>
+<th style="text-align: right;">Duo40 MPa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14.5 N·m, two planets carrying</td>
+<td style="text-align: right;">36.35</td>
+<td style="text-align: right;">38.17</td>
+</tr>
+<tr>
+<td>14.5 N·m, one carrying</td>
+<td style="text-align: right;">51.41</td>
+<td style="text-align: right;">53.99</td>
+</tr>
+<tr>
+<td>22 N·m, two carrying</td>
+<td style="text-align: right;">44.78</td>
+<td style="text-align: right;">47.02</td>
+</tr>
+<tr>
+<td>22 N·m, one carrying</td>
+<td style="text-align: right;">63.33</td>
+<td style="text-align: right;">66.50</td>
+</tr>
+</tbody>
+</table>
+<p>The earlier project's 45 MPa contact reference is unverified for a specific print. Even against that assumption the two-planet Duo40 design case exceeds it. One-planet loading exceeds it even at 14.5 N·m in both designs. Do not infer working load, fatigue life or shock rating from these numbers. Remaining checks include tooth-root bending and fatigue, layer adhesion, pin fit, bearing retention, wear, housing twist, screw preload and relaxation, hex contact pressure, arm bending moments and brake sizing. The two output bearings are adjacent. An external arm pivot should react overhung loads.</p>
+<h2>Bench sequence</h2>
+<ol>
+<li>Confirm a mechanically supported horizontal test rig, guards, controlled torque limit, independent restraint and working emergency stop. Keep the robot arm detached. Have the real printed load path, electrical protections and bracket reviewed before powered tests.</li>
+<li>Hand-turn the full assembly in both directions. Inspect every planet for binding, worn tips and edge-only marking. Check that the input, intermediate and output turns agree. Marking can identify poor contact but cannot prove equal sharing.</li>
+<li>Check retention, axial end play, bearing temperature, no-load draw, noise and reversal play at low speed. Measure input and output speed separately. Confirm no skipped steps on starts and stops. Inspect after conditioning the nylon at service temperature and humidity.</li>
+<li>Use a guarded torque brake or dynamometer. Increase load only within reviewed limits. Record measured torque, efficiency, lash and temperatures in bench.csv. Stop on creep, loosening, rubbing, cracked roots, heating, stalls or changes in noise. The two comparison torques above are not instructions to apply those loads.</li>
+<li>Establish endurance at the intended duty cycle. For gravity service verify a suitable normally engaged brake and independent mechanical catch with a captive load, including power loss and gearbox failure. Keep people out of the sweep and drop zones. The drive can back-drive.</li>
+</ol>
+<p><a href="https://www.orientalmotor.com/stepper-motors/technology/speed-torque-curves-for-stepping-motors.html">Stepper motor speed and torque</a> · <a href="https://www.mayr.com/en/lp/robotics-and-automation">Brake applications in robotics</a> · <a href="https://help.prusa3d.com/article/arachne-perimeter-generator_352769">Slicer thin-feature behaviour</a></p></details><details id="alt"><summary>Optional printed input</summary><h1>Optional printed motor drive for an 8 mm D shaft</h1>
+<p>Use this option for fit and wear trials if the specified metal flange hub cannot be sourced. It replaces M_steel_hub, M_drive_disc, four M_adapter_screw and four M_adapter_nut. Keep the four M6 drive nuts, register, sun and all other hardware. The main assembly STEP and viewer display the stock metal version.</p>
+<ol>
+<li>Check D_gauge on the actual shaft. This option assumes an 8 mm shaft with a 0.5 mm flat facing +Y. The circular bore is 8.14 and the flat lies 3.57 from the centre. The flat must cover the engagement length starting at Z7.5. The bore ends at Z24. Reject a bottoming shaft or a short flat.</li>
+<li>Print D_drive with the wide face on the bed as exported. Check slot roofs and the radial bore with local support where needed. The STEP shows the part with its rear at local zero. In the assembly this part spans Z7.5 to Z30 from the motor.</li>
+<li>Insert a standard M5 nut AF8 × 4 into the rear slot with flats against the sides. Pass a single M5 × 12 socket screw radially from +Y at Z13 to bear against the shaft flat. Seat the screw without crushing the print. Confirm the axial position, retention and concentricity before fitting the shroud. Check the front drive plane sits exactly at Z30.</li>
+<li>Assemble the four M6 nuts, register and sun as in the main guide. The D interface can creep or wear under reversal. Reinspect after every trial. Stop on rotation, pullout, cracking, increasing lash or screw loosening. No operating torque rating has been established for this option.</li>
+</ol></details></main><script>function go(){let t=document.getElementById(location.hash.slice(1));if(t){t.open=true;t.scrollIntoView()}}onhashchange=go;go();</script></html>

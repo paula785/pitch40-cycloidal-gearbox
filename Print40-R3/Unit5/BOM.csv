@@ -1,0 +1,42 @@
+ID,Qty,Route,Specification,Estimated grams each
+M_mount,1,print,NEMA 23 on 47.14 square. Pilot through. Nut seats up.,115.3
+M_mount_nuts,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+M_steel_hub,1,buy,"Stock 8 mm flange hub 32 OD x 13, 16 boss, 4 x 4 on 24 PCD. Includes two radial set screws. Verify dimensions.",28.39
+M_adapter_screw,4,buy,M3 x 12 socket cap DIN 912,1.22
+M_adapter_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+M_drive_disc,1,print,32.32 pilot pocket down. Lock M3 nuts in top seats. M6 nuts face motor.,63.19
+M_drive_nuts,4,buy,M6 DIN 934 hex nut AF10 height 5,2.29
+M_shroud,1,print,Fit after setting hub. Full perimeter guard.,242.99
+M_shroud_index,4,print,Printed 6 x 6 locating button. Stand upright.,0.19
+A_sun,1,print,Sun points up. Four M6 drive screws. Rear annular pilot groove.,104.22
+A_register,1,print,Centre both annular seats. Check slip fit.,2.04
+A_drive_screw,4,buy,M6 x 16 socket cap DIN 912,7.24
+A_ring,1,print,80 internal teeth. Bolt pattern 1.,550.05
+A_ring_index,4,print,Printed 6 x 6 locating button. Stand upright.,0.19
+A_bridge,1,print,Integral posts up. Trap M8 axle heads and M5 nuts flat.,118.89
+A_post_nut,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+A_post_screw,4,buy,M5 x 45 socket cap DIN 912,9.15
+A_axle,4,buy,M8 x 60 DIN 931 partial thread hex bolt AF13. Require smooth full shank >= 34 mm.,29.74
+A_axle_nut1,4,buy,M8 DIN 934 hex nut AF13 height 6.5,4.91
+A_axle_nut2,4,buy,M8 DIN 934 hex nut AF13 height 6.5,4.91
+A_planet,4,print,30 teeth. 608 flush on each side.,37.01
+A_planet_bearing_1,4,buy,608 ball bearing 8 x 22 x 7,11.42
+A_thrust_1,4,print,Printed thrust ring. Must clear rotating shields.,0.06
+A_planet_bearing_2,4,buy,608 ball bearing 8 x 22 x 7,11.42
+A_thrust_2,4,print,Printed thrust ring. Must clear rotating shields.,0.06
+A_draw_nut,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+A_draw_screw,4,buy,M5 x 90 socket cap DIN 912,16.08
+A_carrier,1,print,AF33.8 hex journal up. Capture M5 nuts from gear side.,222.41
+A_cup,1,print,6008 cup open up. Rear lip retains outer ring.,382.28
+A_cup_index,4,print,Printed 6 x 6 locating button. Stand upright.,0.19
+A_main_1,1,buy,6008 ball bearing 40 x 68 x 15,176.31
+A_main_2,1,buy,6008 ball bearing 40 x 68 x 15,176.31
+B_case_nut,8,buy,M6 DIN 934 hex nut AF10 height 5,2.29
+A_lid,1,print,Outer race keeper. A nuts toward output. B or frame nuts toward motor.,100.55
+A_lid_index,4,print,Printed 6 x 6 locating button. Stand upright.,0.19
+A_nose,1,print,Inner race spacer. Verify end play.,11.14
+A_flange,1,print,Arm or link flange. Arm face down on bed. Hex socket faces up.,122.69
+A_flange_nut,4,buy,M6 DIN 934 hex nut AF10 height 5,2.29
+A_case_nut,8,buy,M6 DIN 934 hex nut AF10 height 5,2.29
+A_tie,8,buy,M6 x 160 socket cap DIN 912,39.17
+A_tie_pad,8,print,Printed head spacer. Under motor-side screws.,0.99

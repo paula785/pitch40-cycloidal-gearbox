@@ -1,0 +1,10 @@
+A sun 20, planet 30, fixed ring 80, counts 4, module 1.56, face 27.6 mm, stage 5:1
+Per motor revolution: sun 1, carrier 0.2, planet spin -0.333333.
+Nominal external pitch contact ratio 1.286, ignores fillets and tolerances.
+B sun 12, planet 36, fixed ring 84, counts 3, module 1.50, face 37.6 mm, stage 8:1
+Per motor revolution: sun 0.2, carrier 0.025, planet spin -0.033333.
+Nominal external pitch contact ratio 1.256, ignores fillets and tolerances.
+Mesh lash only, 550 mm radius: 3.07 mm. Excludes load deflection and all interfaces.
+40 input turns = one output turn. Geometric check only.
+Joint: four flange bolt axes match at PCD68, eight shell axes at PCD144. Mating faces coplanar at Z185.5. Housing Z151.5 to Z197.5.
+All shared printed parts byte-identical with Unit5 or Unit8. See conversion list in ASSEMBLY.md.

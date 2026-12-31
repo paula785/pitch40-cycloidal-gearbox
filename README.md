@@ -1,3 +1,18 @@
+# Print40 R3 Â· Integrated and modular builds
+
+**[Download R3](downloads/Print40-R3.zip)** Â· [Fit kit](downloads/Print40-R3-fit-kit.zip) Â· [Assembly](Print40-R3/ASSEMBLY.md) Â· [Egypt sourcing](Print40-R3/EGYPT.md) Â· [Design checks](Print40-R3/ENGINEERING.md)
+
+Use **[Core40](Print40-R3/Core40/)** for the integrated 40:1 prototype or **[Duo40](Print40-R3/Duo40/)** for the complete 5:1 â†’ 8:1 connection. The [5:1](Print40-R3/Unit5/) and [8:1](Print40-R3/Unit8/) units can also be built separately. All custom parts are printable. Use the matching stock hardware list. Extract R3 and open START_HERE.html locally.
+
+| Core40 Â· integrated 40:1 | Duo40 Â· connected 40:1 |
+|---|---|
+| ![Core40](Print40-R3/Core40/cutaway.png) | ![Duo40](Print40-R3/Duo40/cutaway.png) |
+| [CAD assembly](Print40-R3/Core40/assembly/Core40.step) Â· 270 mm face to face | [CAD assembly](Print40-R3/Duo40/assembly/Duo40.step) Â· 351 mm face to face |
+
+**Bench prototypes only.** Estimated solid builds weigh 5.08 and 6.60 kg before the motor. No physical torque, fatigue or safety rating has been established. Keep suspended loads independently supported. The R2 and R1 files below remain separate.
+
+---
+
 # Print40 R2 · 3D-printable NEMA 23 gearbox
 
 **[Download the fit kit](downloads/Print40-R2-fit-kit.zip)** · **[Download the complete R2 design](downloads/Print40-R2.zip)** · [Browse the R2 files](Print40-R2/)
