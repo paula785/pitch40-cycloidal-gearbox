@@ -1,0 +1,105 @@
+A_bridge                 closed, one solid   [90. 90. 37.] mm
+A_carrier                closed, one solid   [ 90.   90.  102.6] mm
+A_cup                    closed, one solid   [120.  120.   11.6] mm
+A_divider                closed, one solid   [120.  120.    8.6] mm
+A_planet                 closed, one solid   [42.88 42.94 28.  ] mm
+A_plate                  closed, one solid   [90. 90.  6.] mm
+A_ring                   closed, one solid   [120.  120.   50.6] mm
+A_sun                    closed, one solid   [32.  32.  52.5] mm
+B_bridge                 closed, one solid   [90. 90. 67.] mm
+B_carrier                closed, one solid   [90.  90.  61.5] mm
+B_cup                    closed, one solid   [120.  120.   20.6] mm
+B_frame                  closed, one solid   [120.  120.    5.2] mm
+B_lid                    closed, one solid   [120.  120.    9.8] mm
+B_planet                 closed, one solid   [39.3  38.91 58.  ] mm
+B_plate                  closed, one solid   [90. 90.  6.] mm
+B_race_inner             closed, one solid   [53.2 53.2  5. ] mm
+B_race_outer             closed, one solid   [64.84 64.84  5.  ] mm
+B_ring                   closed, one solid   [120. 120.  82.] mm
+E_post                   closed, one solid   [12.  12.  37.8] mm
+E_rotor                  closed, one solid   [21. 21. 17.] mm
+E_shim                   closed, one solid   [12.  12.   0.8] mm
+E_tray                   closed, one solid   [66. 66.  2.] mm
+H_key                    closed, one solid   [  5. 205.   5.] mm
+J_anchor                 closed, one solid   [132. 132.   6.] mm
+J_cover                  closed, one solid   [66. 66.  4.] mm
+J_driven_plate           closed, one solid   [68.  68.  36.5] mm
+J_driver                 closed, one solid   [84. 84. 35.] mm
+J_float                  closed, one solid   [96. 70. 14.] mm
+J_inner_long             closed, one solid   [19.3 19.3 11. ] mm
+J_inner_short            closed, one solid   [19.3 19.3  6.2] mm
+J_locating               closed, one solid   [96. 70. 14.] mm
+J_spider                 closed, one solid   [55.14 55.14 21.  ] mm
+M_mount                  closed, one solid   [120. 120.   7.] mm
+M_shroud                 closed, one solid   [120.  120.   22.6] mm
+N_flange                 closed, one solid   [84.  84.  16.5] mm
+N_sleeve                 closed, one solid   [53.2 53.2 25. ] mm
+E_post                   closed, one solid   [12.  12.  37.8] mm
+E_rotor                  closed, one solid   [21. 21. 17.] mm
+E_shim                   closed, one solid   [12.  12.   0.8] mm
+E_tray                   closed, one solid   [66. 66.  2.] mm
+hub_pattern              closed, one solid   [48. 48.  2.] mm
+J_anchor                 closed, one solid   [132. 132.   6.] mm
+jaw_sample_0             closed, one solid   [62.  62.   5.2] mm
+jaw_sample_1             closed, one solid   [62.  62.   5.2] mm
+magnet_4.05              closed, one solid   [12. 12.  2.] mm
+magnet_4.16              closed, one solid   [12. 12.  2.] mm
+magnet_4.26              closed, one solid   [12. 12.  2.] mm
+seat_32.00               closed, one solid   [40. 40.  4.] mm
+seat_32.08               closed, one solid   [40. 40.  4.] mm
+seat_32.16               closed, one solid   [40. 40.  4.] mm
+shaft_15.04              closed, one solid   [21. 21.  5.] mm
+shaft_15.16              closed, one solid   [21. 21.  5.] mm
+shaft_15.28              closed, one solid   [21. 21.  5.] mm
+shim_0.6                 closed, one solid   [12.  12.   0.6] mm
+shim_1.0                 closed, one solid   [12. 12.  1.] mm
+shim_1.2                 closed, one solid   [12.  12.   1.2] mm
+shim_1.4                 closed, one solid   [12.  12.   1.4] mm
+TPU_full_12.20           closed, one solid   [55.1 55.1 21. ] mm
+TPU_full_12.50           closed, one solid   [55.15 55.15 21.  ] mm
+TPU_spider_12.20         closed, one solid   [55.1 55.1  3. ] mm
+TPU_spider_12.42         closed, one solid   [55.14 55.14  3.  ] mm
+TPU_spider_12.50         closed, one solid   [55.15 55.15  3.  ] mm
+Print40-R5.1.step: 197 STEP solids valid after re-import
+A_bridge.step: 1 STEP solids valid after re-import
+A_carrier.step: 1 STEP solids valid after re-import
+A_cup.step: 1 STEP solids valid after re-import
+A_divider.step: 1 STEP solids valid after re-import
+A_planet.step: 1 STEP solids valid after re-import
+A_plate.step: 1 STEP solids valid after re-import
+A_ring.step: 1 STEP solids valid after re-import
+A_sun.step: 1 STEP solids valid after re-import
+B_bridge.step: 1 STEP solids valid after re-import
+B_carrier.step: 1 STEP solids valid after re-import
+B_cup.step: 1 STEP solids valid after re-import
+B_frame.step: 1 STEP solids valid after re-import
+B_lid.step: 1 STEP solids valid after re-import
+B_planet.step: 1 STEP solids valid after re-import
+B_plate.step: 1 STEP solids valid after re-import
+B_race_inner.step: 1 STEP solids valid after re-import
+B_race_outer.step: 1 STEP solids valid after re-import
+B_ring.step: 1 STEP solids valid after re-import
+E_post.step: 1 STEP solids valid after re-import
+E_rotor.step: 1 STEP solids valid after re-import
+E_shim.step: 1 STEP solids valid after re-import
+E_tray.step: 1 STEP solids valid after re-import
+H_key.step: 1 STEP solids valid after re-import
+J_anchor.step: 1 STEP solids valid after re-import
+J_cover.step: 1 STEP solids valid after re-import
+J_driven_plate.step: 1 STEP solids valid after re-import
+J_driver.step: 1 STEP solids valid after re-import
+J_float.step: 1 STEP solids valid after re-import
+J_inner_long.step: 1 STEP solids valid after re-import
+J_inner_short.step: 1 STEP solids valid after re-import
+J_locating.step: 1 STEP solids valid after re-import
+J_spider.step: 1 STEP solids valid after re-import
+M_mount.step: 1 STEP solids valid after re-import
+M_shroud.step: 1 STEP solids valid after re-import
+N_flange.step: 1 STEP solids valid after re-import
+N_sleeve.step: 1 STEP solids valid after re-import
+STL profiles. Check all planet clockings, then one complete repeating tooth engagement at 241 positions for each stage.
+A min flank distance in mm: sun 0.0601, ring 0.0573. Envelope gaps to post 7.954, to adjacent planet 4.112.
+B min flank distance in mm: sun 0.0590, ring 0.0570. Envelope gaps to post 2.833, to adjacent planet 3.126.
+print: 49 pieces, 2208.4 estimated g
+buy: 148 pieces, 2656.3 estimated g
+Mass assumes fully solid PA612-CF15 1.03 g/cm3, simplified fasteners and effective bearing density 5.0 g/cm3. Motor is an envelope. TPU at 1.20. Frame, arm, brake and external fasteners excluded.

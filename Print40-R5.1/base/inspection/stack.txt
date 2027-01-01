@@ -1,0 +1,17 @@
+4 M_adapter_screw axes and nuts match. Nominal end beyond nut 0.10 mm.
+8 A_tie axes and nuts match. Nominal end beyond nut 0.50 mm.
+8 B_tie axes and nuts match. Nominal end beyond nut 0.60 mm.
+3 A_cage_screw axes and nuts match. Nominal end beyond nut 0.80 mm.
+4 B_cage_screw axes and nuts match. Nominal end beyond nut 0.80 mm.
+4 N_clamp_screw axes and nuts match. Nominal end beyond nut 0.40 mm.
+A plate gap 30.0 mm, planet axial play 0.4 mm. Pin axial float 0.4 mm. Pilot shoulder gap 0.1 mm, engagement 6.9 mm.
+B plate gap 60.0 mm, planet axial play 0.4 mm. Pin axial float 0.4 mm. Pilot shoulder gap 0.1 mm, engagement 6.9 mm.
+M_mount meets M_shroud at Z7.00
+M_shroud meets A_ring at Z29.60
+A_ring meets A_cup at Z80.20
+A_cup meets A_divider at Z91.80
+A_divider meets B_ring at Z100.40
+B_ring meets B_cup at Z182.40
+B_cup meets B_frame at Z203.00
+B_frame meets B_lid at Z208.20
+Frame gap 10 mm. Output bearing spacing 12 mm centre to centre. All checks nominal, before tolerances or temperature.

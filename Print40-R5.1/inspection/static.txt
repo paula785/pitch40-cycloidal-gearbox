@@ -1,0 +1,1 @@
+197 modelled instances, 691 candidate pairs with overlapping boxes, 0 solid overlaps > 0.0001 cubic mm at home. Faceted geometry. Simplified motor, hub and PCB envelopes. Frame, arm, brake, glue, leads, thread details and external fasteners omitted.
