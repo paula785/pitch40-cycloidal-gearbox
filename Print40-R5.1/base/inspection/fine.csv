@@ -1,6 +1,0 @@
-STL,layers,bridge_paths,overhang_paths,support_paths,gear_layer_z,tooth_count,tips_visited,max_tip_radial_shortfall_mm
-A_carrier.stl,1025,0,200,0,50,12,12,0.002
-A_sun.stl,524,0,0,0,20,9,9,0.013
-A_divider.stl,85,0,633,0,,,,
-B_carrier.stl,614,0,162,0,,,,
-N_flange.stl,164,0,431,0,,,,

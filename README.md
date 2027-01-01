@@ -1,19 +1,3 @@
-# Print40 R5.1 | NEMA 23 Joint 1 with AS5600 feedback
-
-**[Download R5.1](downloads/Print40-R5.1.zip)** | [Fit kit](downloads/Print40-R5.1-fit-kit.zip) | [Build guide](Print40-R5.1/) | [STEP assembly](Print40-R5.1/assembly/Print40-R5.1.step)
-
-R5.1 keeps the R5 40:1 reducer and adds a flexible jaw coupling, two external 6002 bearings and a 15 mm joint shaft. The AS5600 reads the shaft after the coupling. The motor input fits the 8 mm shaft specified for the Usongshine 23HS5628-8.0.
-
-![NEMA 23 motor, two planetary stages, coupling, supported joint shaft and encoder](Print40-R5.1/cutaway.png)
-
-**Bench prototype only.** Check the 517 mm overall length, frame clearance and stock clamp dimensions before printing. Load capacity and feedback accuracy still need physical testing. The ESP32 example has motion disabled by default. Provide independent support and a suitable brake before testing a gravity-loaded joint.
-
-Extract the full ZIP and open **Print40-R5.1/START_HERE.html** for the workshop guide or **Print40-R5.1/Viewer.html** for the interactive assembly.
-
-[Print quantities](Print40-R5.1/prints.csv) | [Stock hardware](Print40-R5.1/stock.csv) | [Encoder wiring and firmware](Print40-R5.1/control/) | [Validation](Print40-R5.1/CHECKS.md) | [CAD source](Print40-R5.1/source/)
-
----
-
 # Print40 R5 | 40:1 NEMA 23 planetary gearbox
 
 **[Download R5](downloads/Print40-R5.zip)** | [Calibration kit](downloads/Print40-R5-fit-kit.zip) | [Browse R5](Print40-R5/) | [Assembly STEP](Print40-R5/assembly/Print40-R5.step)

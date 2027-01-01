@@ -1,7 +1,0 @@
-R5.1 concentric radial separation. Nominal rigid geometry only. Shaft/bearing fits excluded.
-Smallest conservative gap ['N_flange', 'J_anchor_screw', 228.0, 229.0, 1.25]
-chip to magnet 1.300 mm
-rotor to tray 0.600 mm
-motor shaft to sun 0.500 mm
-head to clamp 2.000 mm
-motor rear to tie tip 517.000 mm

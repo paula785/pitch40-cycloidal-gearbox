@@ -1,1 +1,0 @@
-M3 substitute, four cap screws and four nuts. Home-pose check with surrounding hardware passed at 0.0001 cubic mm threshold. Sun shape unchanged. No clamp slip or load test.
